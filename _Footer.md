@@ -1,1 +1,1 @@
-[OpenHornet Website](https://www.openhornet.com) -+- [OpenHornet Discord](https://discord.gg/G5PA5ju) -+- [Donate to OpenHornet](https://www.openhornet.com/campaigns/donate/)
+[OpenHornet Website](https://www.openhornet.com) :: [OpenHornet Discord](https://discord.gg/G5PA5ju) :: [Donate to OpenHornet](https://www.openhornet.com/campaigns/donate/)
