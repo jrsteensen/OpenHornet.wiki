@@ -1,6 +1,6 @@
-DDI Software Requirements
+# Requirements
 
-General Software Requirements:
+## General Software Requirements
 * The programming language for single PCB sketches shall be Arduino C.
 * There shall be one single sketch for each PCB.
 * The single sketch software shall be integrated into the rest of the OH Software ecosystem.
@@ -15,7 +15,7 @@ General Software Requirements:
 * The sketch shall have an automatically generated API documentation who is created using Doxigen.
 * The sketch shall undergo rigorous testing before release.
 
-## Sketch specific Requirements
+## Sketch Specific Requirements
 * This sketch shall run on the custom Arduino Nano based DDI Shield and command the custom DDI Button Board.
 * This sketch shall have the name 1A3A (Left DDI/RS485 Address: 2) or 1A6A (Right DDI/RS485 Address: 5)
 * This sketch shall handle the following hardware components:
