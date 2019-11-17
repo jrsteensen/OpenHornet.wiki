@@ -1,4 +1,3 @@
-# General Software Requirements
 * The programming language for single PCB sketches shall be Arduino C.
 * There shall be one single sketch for each PCB.
 * The single sketch software shall be integrated into the rest of the OH Software ecosystem.
