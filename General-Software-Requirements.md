@@ -16,3 +16,4 @@
 * The sketch shall be deployed by travis-ci.
 * The sketch shall have an automatically generated API documentation who is created using Doxigen.
 * The sketch shall undergo rigorous testing before release.
+* _You can find a good introduction to the process here:_ https://learn.adafruit.com/the-well-automated-arduino-library
