@@ -1,5 +1,3 @@
-# Finishing
-
 ## Preface
 All parts shown in this manual are PLA. The same steps apply to other materials as well. The only thing changing is the sandpaper grain sizes. Use coarser sandpaper for harder materials and finer for softer materials.
 
