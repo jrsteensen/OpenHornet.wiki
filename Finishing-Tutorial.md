@@ -54,12 +54,12 @@ Lastly, apply one or two coats of matte lacquer over the part. Those are only fo
 # DLP Parts
 The good thing about DLP parts is, that they almost don't need any post-processing. Nevertheless, here are some steps I do to my DLP parts. Especially parts who have text or other engravings in them.
 
-### Without engraving
+## Without engraving
 I leave parts who have no engraving in them mostly unprocessed. I only use some P600 fine sandpaper to sand away any print lines who are visible. So I get a smooth surface.
 
 `IMAGES TO BE INSERTED`
 
-### With engraving
+## With engraving
 
 ### 1. Thin paint
 Thin some paint with quite a bit of water. I use acrylic paint. Then fill all the engravings with that thin paint. The thinning of the paint makes sure that the paint will flow into every small part of the engraving. Make sure the paint is fully cured before you proceed to the next step.
