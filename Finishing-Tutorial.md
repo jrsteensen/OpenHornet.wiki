@@ -1,7 +1,7 @@
 ## Preface
 All parts shown in this manual are PLA. The same steps apply to other materials as well. The only thing changing is the sandpaper grain sizes. Use coarser sandpaper for harder materials and finer for softer materials.
 
-## FDM Parts
+# FDM Parts
 
 ### 1. Remove Supports and Skirt
 
@@ -51,7 +51,7 @@ Lastly, apply one or two coats of matte lacquer over the part. Those are only fo
 
 `IMAGES TO BE INSERTED`
 
-## DLP Parts
+# DLP Parts
 The good thing about DLP parts is, that they almost don't need any post-processing. Nevertheless, here are some steps I do to my DLP parts. Especially parts who have text or other engravings in them.
 
 ### Without engraving
