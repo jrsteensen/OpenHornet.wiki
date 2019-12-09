@@ -5,7 +5,7 @@ All parts shown in this manual are PLA. The same steps apply to other materials 
 
 ### 1. Remove Supports and Skirt
 
-Breakaway Supports. Or cut them with a hobby knife. Then remove the skirt. First with a hobby knife and then with a deburring tool if you have one. If you don't I suggest you get one. There is nothing better to clean up printed parts.
+Breakaway Supports (if there are any). Or cut them with a hobby knife. Then remove the skirt (If you printed one). First with a hobby knife and then with a deburring tool if you have one. If you don't I suggest you get one. There is nothing better to clean up printed parts.
 
 `IMAGES TO BE INSERTED`
 
