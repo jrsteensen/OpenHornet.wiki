@@ -12,19 +12,21 @@
 1. Utilize Arduino and DCS-BIOS control stack.
 1. Utilize test points as required on PCB.
 1. Input electrical requirement: 120AC @ 60hz.
-   1. ABSIS Standard Data Bus
-      - RS485 (via MAX487)
-      - Usage: A, B, GND (3 wire)
-      - Straight Male Connector:
-      - RA Male Connector:
-      - Female Connector (Cable Side):
-   1. ABSIS Standard Power Bus
-      - Usage: 3.3V, 5V, 12V, GND
-      - Straight Male Connector:
-      - RA Male Connector:
-      - Female Connector (Cable Side):
+### Common Connectors/Buses
+1. ABSIS Standard Data Bus
+   - RS485 (via MAX487)
+   - Usage: A, B, GND (3 wire) - What gauge wire?
+   - Straight Male Connector: TBD
+   - RA Male Connector: TBD
+   - Female Connector (Cable Side): TBD
+1. ABSIS Standard Power Bus
+   - Usage: 3.3V, 5V, 12V, GND - What gauge wire?
+   - Straight Male Connector: TBD
+   - RA Male Connector: TBD
+   - Female Connector (Cable Side): TBD
 ### PCB Design Rules
 1. Comply with [JLCPCB design rules](https://jlcpcb.com/capabilities/Capabilities)
+1. All PCBs shall be 2 layer max, except UFC which may be 4-6 layer max.
 #### Bypass Caps
 1. When in doubt, give each power pin a 0.1 µF ceramic cap, preferably size 0805 or smaller, in parallel with a 10 µF polarized tantalum or ceramic. You can probably omit the 10 µF cap, or replace it with something smaller, if you are concerned only about high-frequency noise.
 1. If you need to compensate for long-term supply deviations that will require large amounts of stored charge, you may need to give each IC an additional larger capacitor, say 47 µF.
