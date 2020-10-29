@@ -37,14 +37,14 @@
 ### AP Module PCB
 ### Right Eyebrow Warning Indicator PCB
 ### Left Eyebrow Warning Indicator PCB
-LIP PCBs:
+## LIP PCBs:
 ### AMPCD Button PCB
 ### IFEI Button PCB
 ### JETT Select PCB
 ### RWR Control Panel PCB
-Right Console PCBs:
+## Right Console PCBs:
 ### Caution Panel PCB
-Left Console PCBs:
+## Left Console PCBs:
 ### Throttle PCB(s?)
-Center Tub PCBs:
+## Center Tub PCBs:
 ### Stick PCB(s?)
