@@ -12,6 +12,8 @@
 1. Utilize Arduino and DCS-BIOS control stack.
 1. Utilize test points as required on PCB.
 1. Input electrical requirement: 120AC @ 60hz.
+### Inputs
+1. Utilize 10k pulldown resistors on all digital inputs.
 ### Common Connectors/Buses
 1. ABSIS Standard Data Bus
    - RS485 (via MAX487)
