@@ -1,7 +1,8 @@
 # Electronics Redesign Requirements
 ## General Requirements
 1. All SMD Components should be on one side of PCB to facilitate ordering PCBs pre-fabbed.
-1. Utilize JLCPCB components wherever possible to facilitate fabrication.
+1. Utilize JLCPCB SMD components wherever possible to facilitate fabrication.
+1. Utilize LCSC through-hole (PTH) components as they ship with JLCPCB. 
 1. Power and bus connectors should be placed on opposing sides of PCB to allow under-console “flow” of cables horizontally without additional stresses, with the option of utilizing.
 1. Remove bus terminator resistor positions from PCBs. Operators can simply replace the connector at the end of the bus with the resistor.
 1. Remove 12V transistors from PCBs. Can specify a COTS replacement.
