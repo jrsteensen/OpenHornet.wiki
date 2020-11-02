@@ -19,6 +19,13 @@
 1. Utilize ABSIS Backlighting Bus.
 
 ### Common Connectors/Buses
+1. ABSIS Power-In Bus
+   - Type: PWR
+   - Usage: 12v, 5v, 3.3v, GND (6 wire, 20 AWG)
+   - Straight Header: [430450415](https://www.molex.com/molex/products/part-detail/pcb_headers/430450415)
+   - Right-Angle Header: [430450421](https://www.molex.com/molex/products/part-detail/pcb_headers/430450421)
+   - Cable Assy: [451320401 (150mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/451320401), [451350403 (300mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/451350403), [451350410 (1m)](https://www.molex.com/molex/products/part-detail/cable_assemblies/451350410)
+   - Notes: This is used for Mega Master & Backlighting Controller
 1. ABSIS Bus
    - Type: RS485 (via MAX487) + PWR
    - Usage: 12v, 5v, 3.3v, RS485-A, RS485-B, GND (6 wire, 20 AWG)
