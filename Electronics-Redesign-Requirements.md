@@ -22,16 +22,16 @@
 1. ABSIS Power-In Bus
    - Type: PWR
    - Usage: 12v, 5v, 3.3v, GND (6 wire, 20 AWG)
-   - Straight Header: [430450415](https://www.molex.com/molex/products/part-detail/pcb_headers/430450415)
-   - Right-Angle Header: [430450421](https://www.molex.com/molex/products/part-detail/pcb_headers/430450421)
-   - Cable Assy: [451320401 (150mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/451320401), [451350403 (300mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/451350403), [451350410 (1m)](https://www.molex.com/molex/products/part-detail/cable_assemblies/451350410)
+   - Straight Header: [0430450412](https://www.molex.com/molex/products/part-detail/pcb_headers/0430450412)
+   - Right-Angle Header: [0430450400](https://www.molex.com/molex/products/part-detail/pcb_headers/0430450400)
+   - Cable Assy: [0451320401 (150mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/0451320401), [0451350403 (300mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/0451320403), [0451350410 (1m)](https://www.molex.com/molex/products/part-detail/cable_assemblies/0451320410)
    - Notes: This is used for Mega Master & Backlighting Controller
 1. ABSIS Bus
    - Type: RS485 (via MAX487) + PWR
    - Usage: 12v, 5v, 3.3v, RS485-A, RS485-B, GND (6 wire, 20 AWG)
-   - Straight Header: [430450615](https://www.molex.com/molex/products/part-detail/pcb_headers/430450615)
-   - Right-Angle Header: [430450621](https://www.molex.com/molex/products/part-detail/pcb_headers/430450621)
-   - Cable Assy: [451350601 (150mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/451350601), [451350603 (300mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/451350603), [451350610 (1m)](https://www.molex.com/molex/products/part-detail/cable_assemblies/451350610)
+   - Straight Header: [0430450612](https://www.molex.com/molex/products/part-detail/pcb_headers/0430450612)
+   - Right-Angle Header: [0430450621](https://www.molex.com/molex/products/part-detail/pcb_headers/0430450621)
+   - Cable Assy: [0451320601 (150mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/0451320601), [0451320603 (300mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/0451320603), [0451320610 (1m)](https://www.molex.com/molex/products/part-detail/cable_assemblies/0451320610)
 1. ABSIS Backlighting Bus
    - Usage: PWM, 5V, GND (3 wire, 20 AWG)
    - Straight Header: [436500315](https://www.molex.com/molex/products/part-detail/pcb_headers/436500315)
