@@ -2,6 +2,7 @@
 - Requirements
     - [Design Requirements](Design-Requirements)
     - [SIM CTRL Panel](SIM-CTRL-Panel)
+    - [Electronics Redesign Requirements](Electronics-Redesign-Requirements)
 
 ### Electronics
 - Manufacturing
