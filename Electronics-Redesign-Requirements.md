@@ -15,18 +15,21 @@
 1. Input electrical requirement: 120AC @ 60hz.
 ### Inputs
 1. Utilize 10k pullup resistors on all digital inputs.
+### Cockpit Backlighting System
+1. Utilize ABSIS Backlighting Bus.
+
 ### Common Connectors/Buses
-1. ABSIS Standard Data Bus
-   - RS485 (via MAX487)
-   - Usage: A, B, GND (3 wire) - What gauge wire?
-   - Straight Male Connector: TBD
-   - RA Male Connector: TBD
-   - Female Connector (Cable Side): TBD
-1. ABSIS Standard Power Bus
-   - Usage: 3.3V, 5V, 12V, GND - What gauge wire?
-   - Straight Male Connector: TBD
-   - RA Male Connector: TBD
-   - Female Connector (Cable Side): TBD
+1. ABSIS Bus
+   - Type: RS485 (via MAX487) + PWR
+   - Usage: 12v, 5v, 3.3v, RS485-A, RS485-B, GND (6 wire, 20 AWG)
+   - Straight Header: [430450615](https://www.molex.com/molex/products/part-detail/pcb_headers/430450615)
+   - Right-Angle Header: [430450621](https://www.molex.com/molex/products/part-detail/pcb_headers/430450621)
+   - Cable Assy: [451350601 (150mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/451350601), [451350603 (300mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/451350603), [451350610 (1m)](https://www.molex.com/molex/products/part-detail/cable_assemblies/451350610)
+1. ABSIS Backlighting Bus
+   - Usage: PWM, 5V, GND (3 wire, 20 AWG)
+   - Straight Header: [436500315](https://www.molex.com/molex/products/part-detail/pcb_headers/436500315)
+   - Right-Angle Header: [436500300](https://www.molex.com/molex/products/part-detail/pcb_headers/436500300)
+   - Cable Assy: [1451320300 (75mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/1451320300), [1451320301 (150mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/1451320301), [1451320303 (300mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/1451320303), [1451320310 (1m)](https://www.molex.com/molex/products/part-detail/cable_assemblies/1451320310)
 ### PCB Design Rules
 1. Comply with [JLCPCB design rules](https://jlcpcb.com/capabilities/Capabilities)
 1. All PCBs shall be 2 layer max, except UFC which may be 4-6 layer max.
@@ -36,9 +39,37 @@
 1. Locate the high-frequency ceramic caps as close to the power pin as possible, and use short traces and vias to minimize parasitic inductance and resistance. (within .3" of power pin.) The location of larger capacitors intended for low-frequency bypassing is not quite as critical, but these also should be close to the IC—within a half-inch or so.
 ## Arduino Based Simulator Interface System (ABSIS) Requirements
 ### ABSIS Nano
+1. Controller: Arduino Nano
+1. Comm In: RS485 Slave (TX/RX0)
+1. Comm Out: N/A
+1. Power: ABSIS PWR Bus
+1. Library: As required for components.
+1. Function: Breaks out Nano I/O for easy wiring of pit. 12V I/O Accessory boards may be wired to digital outputs to support 12V components (solenoids, etc.) Requires jumper/DIP Switch to support disabling RS485/enabling USB for programming purposes.
 ### ABSIS Mega
-### ABSIS Bus Master(?)
+1. Controller: Arduino Mega
+1. Comm In: RS485 Slave (TX/RX0)
+1. Comm Out: N/A
+1. Power: ABSIS PWR Bus
+1. Library: As required for components.
+1. Function: Breaks out Mega I/O for easy wiring of pit. 12V I/O Accessory boards may be wired to digital outputs to support 12V components (solenoids, gauge servos/steppers, etc.) Requires jumper/DIP Switch to support disabling RS485/enabling USB for programming purposes.
+### ABSIS RS485 Bus Master (Mega)
+1. Controller: Arduino Mega
+1. Comm In: USB
+1. Comm Out1: RS485 Master (D2/TX1/RX1)
+1. Comm Out2: RS485 Master (D3/TX2/RX2)
+1. Comm Out3: RS485 Master (D4/TX3/RX3)
+1. Power: ABSIS PWR Bus (Vin: 12V)
+1. Library: As required for components.
+1. Function: Breaks out Mega I/O for easy wiring of pit. 12V I/O Accessory boards may be wired to digital outputs to support 12V components (solenoids, gauge servos/steppers, etc.) Requires jumper/DIP Switch to support disabling RS485/enabling USB for programming purposes.
+### ABSIS Backlighting Controller
+1. Controller: Arduino Mega
+1. Comm In: USB
+1. Comm Out: ABSIS Backlighting Bus
+1. Power: ABSIS PWR Bus
+1. Library: FastLED
+1. Function: Breaks out all PWM pins to standard ABSIS Backlight Bus. Utilizes direct PC comms via USB at the top level, runs Backlighting Bus to each console.
 ### 12V Output Drivers
+- TBD - May use COTS 12V Relay Modules
 ## UIP PCBs:
 ### .55 SQ Indicator PCB
 ### Master Mode Pushbutton PCB
