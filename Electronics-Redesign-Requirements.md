@@ -21,22 +21,44 @@
 ### Common Connectors/Buses
 1. ABSIS Power-In Bus
    - Type: PWR
-   - Usage: 12v, 5v, 3.3v, GND (6 wire, 20 AWG)
+   - Purpose: This bus is used for supplying power from PSU to the Mega Masters & Backlighting Controller.
+   - Usage: 12v, 5v, 3.3v, GND (4 wire, 20 AWG)
+   - Pinout/Wire Colors:
+     - Pin 1: 12V (Yellow)
+     - Pin 2: 5V (Red)
+     - Pin 3: 3.3V (Green)
+     - Pin 4: GND (Black)
    - Straight Header: [0430450412](https://www.molex.com/molex/products/part-detail/pcb_headers/0430450412)
    - Right-Angle Header: [0430450400](https://www.molex.com/molex/products/part-detail/pcb_headers/0430450400)
    - Cable Assy: [0451320401 (150mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/0451320401), [0451350403 (300mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/0451320403), [0451350410 (1m)](https://www.molex.com/molex/products/part-detail/cable_assemblies/0451320410)
-   - Notes: This is used for Mega Master & Backlighting Controller
-1. ABSIS Bus
+     - NOTE: These cables are for reference only. Pinout is not compatible with bus.
+1. ABSIS Primary Bus
    - Type: RS485 (via MAX487) + PWR
+   - Purpose: This bus is used to provide RS485 data and power to slave devices from the ABSIS RS485 Master.
    - Usage: 12v, 5v, 3.3v, RS485-A, RS485-B, GND (6 wire, 20 AWG)
+   - Pinout/Wire Colors:
+     - Pin 1: 12V (Yellow)
+     - Pin 2: 5V (Red)
+     - Pin 3: 3.3V (Green)
+     - Pin 4: RS485 Channel A (Orange)
+     - Pin 5: RS485 Channel B (Blue)
+     - Pin 6: GND (Black)
    - Straight Header: [0430450612](https://www.molex.com/molex/products/part-detail/pcb_headers/0430450612)
    - Right-Angle Header: [0430450621](https://www.molex.com/molex/products/part-detail/pcb_headers/0430450621)
    - Cable Assy: [0451320601 (150mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/0451320601), [0451320603 (300mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/0451320603), [0451320610 (1m)](https://www.molex.com/molex/products/part-detail/cable_assemblies/0451320610)
+     - NOTE: These cables are for reference only. Pinout is not compatible with bus.
 1. ABSIS Backlighting Bus
    - Usage: PWM, 5V, GND (3 wire, 20 AWG)
-   - Straight Header: [436500315](https://www.molex.com/molex/products/part-detail/pcb_headers/436500315)
-   - Right-Angle Header: [436500300](https://www.molex.com/molex/products/part-detail/pcb_headers/436500300)
-   - Cable Assy: [1451320300 (75mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/1451320300), [1451320301 (150mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/1451320301), [1451320303 (300mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/1451320303), [1451320310 (1m)](https://www.molex.com/molex/products/part-detail/cable_assemblies/1451320310)
+   - Purpose: This bus is used for supplying power and PWM data from Backlighting Controller to backlighting PCBs.
+   - Pinout/Wire Colors:
+     - Pin 1: PWM (White)
+     - Pin 2: 5V (Red)
+     - Pin 3: GND (Black)
+     - Pin 4: Not Connected (NC)
+   - Straight Header: [0430450412](https://www.molex.com/molex/products/part-detail/pcb_headers/0430450412)
+   - Right-Angle Header: [0430450400](https://www.molex.com/molex/products/part-detail/pcb_headers/0430450400)
+   - Cable Assy: [0451320401 (150mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/0451320401), [0451350403 (300mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/0451320403), [0451350410 (1m)](https://www.molex.com/molex/products/part-detail/cable_assemblies/0451320410)
+     - NOTE: These cables are for reference only. Pinout is not compatible with bus. 
 ### PCB Design Rules
 1. Comply with [JLCPCB design rules](https://jlcpcb.com/capabilities/Capabilities)
 1. All PCBs shall be 2 layer max, except UFC which may be 4-6 layer max.
