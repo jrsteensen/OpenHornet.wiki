@@ -6,9 +6,9 @@
 1. Power and bus connectors should be placed on opposing sides of PCB to allow under-console “flow” of cables horizontally without additional stresses, with the option of utilizing.
 1. Remove bus terminator resistor positions from PCBs. Operators can simply replace the connector at the end of the bus with the resistor.
 1. Remove 12V transistors from PCBs. Can specify a COTS replacement.
-1. Utilize common PCB components as specified in Table 1 wherever possible.
+1. Utilize common SMD PCB components as specified in Table 1 wherever possible.
+1. Utilize common PTH PCB components as specified in Table 2 wherever possible.
 1. Utilize existing PCB footprints for unique PCBs wherever possible to minimize mechanical redesign.
-1. Evaluate if different PCB for mega masters is desirable.
 1. Utilize tactile switches instead of dome switches throughout pit.
 1. Utilize Arduino and DCS-BIOS control stack.
 1. Utilize test points as required on PCB.
