@@ -44,7 +44,7 @@
      - Pin 5: RS485 Channel B (Blue)
      - Pin 6: GND (Black)
    - Straight Header: [0430450612](https://www.molex.com/molex/products/part-detail/pcb_headers/0430450612)
-   - Right-Angle Header: [0430450621](https://www.molex.com/molex/products/part-detail/pcb_headers/0430450621)
+   - Right-Angle Header: [0430450600](https://www.molex.com/molex/products/part-detail/pcb_headers/0430450600)
    - Cable Assy: [0451320601 (150mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/0451320601), [0451320603 (300mm)](https://www.molex.com/molex/products/part-detail/cable_assemblies/0451320603), [0451320610 (1m)](https://www.molex.com/molex/products/part-detail/cable_assemblies/0451320610)
      - NOTE: These cables are for reference only. Pinout is not compatible with bus.
 1. ABSIS Backlighting Bus
