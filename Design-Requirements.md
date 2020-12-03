@@ -32,7 +32,7 @@ Panels shall consist of the following plys:
 ## Panel Typography
 * Legend Panels shall be engraved to the minimum depth as specified by the material manufacturer.
 * All fonts shall be Gordon Medium Bold or Gordon Medium Condensed Bold as required for specific application.
-* (OUTDATED) 14-point sized font shall be standard, increasing and decreasing as required for specific application.
+* ~~14-point sized font shall be standard, increasing and decreasing as required for specific application.~~
 * On panel revision, the following font sizes shall be adhered unless deviation is required for specific purpose:
   * Panel Label (ECS, SNSR, etc.): 21pt
   * Main Label (MODE, TEMP, etc.): 17pt
