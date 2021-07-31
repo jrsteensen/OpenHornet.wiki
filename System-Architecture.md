@@ -1,4 +1,4 @@
-**# THIS PAGE IS CURRENTLY OBSOLETE**
+# THIS PAGE IS CURRENTLY OBSOLETE
 
 [System Architecture Visio](https://github.com/jrsteensen/OpenHornet/blob/master/docs/OpenHornet%20System%20Architecture.vsd)
 
