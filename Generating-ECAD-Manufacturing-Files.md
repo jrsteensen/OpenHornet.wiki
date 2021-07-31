@@ -37,7 +37,7 @@ Bill of Material with all the needed components.
 -	Set the Output directory to where you want the files to be created.
 -	Set the rest of the options as followed:
 
-![Figure 1](https://github.com/jrsteensen/OpenHornet/blob/master/ECAD/documentation/images/Generating_ECAD_Manufacturing_Files/Figure1.png)
+![Figure 1](https://github.com/jrsteensen/OpenHornet/blob/master/ECAD/docs/images/Generating_ECAD_Manufacturing_Files/Figure1.png)
 
 _Figure 1_
 
@@ -49,7 +49,7 @@ _Figure 1_
 -	Set the rest of the options as followed:
 -	(Change Drill unit to Inches, if you need imperial measurements).
 
-![Figure 2](https://github.com/jrsteensen/OpenHornet/blob/master/ECAD/documentation/images/Generating_ECAD_Manufacturing_Files/Figure2.png)
+![Figure 2](https://github.com/jrsteensen/OpenHornet/blob/master/ECAD/docs/images/Generating_ECAD_Manufacturing_Files/Figure2.png)
 
 _Figure 2_
 
@@ -64,7 +64,7 @@ _Figure 2_
 -	Set the options as follows:
 -	(Change Units to Inches if you need imperial measurements).
 
-![Figure 3](https://github.com/jrsteensen/OpenHornet/blob/master/ECAD/documentation/images/Generating_ECAD_Manufacturing_Files/Figure3.png)
+![Figure 3](https://github.com/jrsteensen/OpenHornet/blob/master/ECAD/docs/images/Generating_ECAD_Manufacturing_Files/Figure3.png)
 
 _Figure 3_
 
