@@ -1,3 +1,5 @@
+**# THIS PAGE IS CURRENTLY OBSOLETE**
+
 [System Architecture Visio](https://github.com/jrsteensen/OpenHornet/blob/master/docs/OpenHornet%20System%20Architecture.vsd)
 
 ![SysArch1](https://github.com/jrsteensen/OpenHornet/blob/master/images/OHSysArch_SHT1.png)
