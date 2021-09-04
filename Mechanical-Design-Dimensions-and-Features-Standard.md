@@ -1,0 +1,7 @@
+This page will document standard hole sizes and feature dimensions used within OH. These should be used unless there is a sound design reason for deviation. These are only to be used for design reference, and not for manufacturing reference since the designer may have deviated.
+
+## Heat-Set Plastic Inserts
+
+### \#2-56 HEAT SET INSERT (McMaster PN: 93365A110)
+* Tapered Hole: Blind, Ø .118 Minor, .115 Depth, Ø .129 Major
+* Clearance Hole: #32 (Ø .116)
