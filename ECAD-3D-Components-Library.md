@@ -13,4 +13,4 @@
 ### Molex_KK-254_AE-6410-02A_1x02_P2.54mm_Vertical.step
 * Path: `../../../../lib/3D/022272021.stp`
 * Rotation: 90/180/0
-* Offset: 1/0/1.5
+* Offset: 1.2/0/1.5
