@@ -9,3 +9,6 @@
 
 ### sk6812mini.step
 * Path: `../../../../lib/3D/sk6812mini.step`
+
+### Molex_KK-254_AE-6410-02A_1x02_P2.54mm_Vertical.step
+* Path: `../../../../lib/3D/022272021.stp`
