@@ -7,3 +7,5 @@
 ### TL1240GQ.STEP
 * Path: `../../../../lib/3D/TL1240GQ.STEP`
 
+### sk6812mini.step
+* Path: `../../../../lib/3D/sk6812mini.step`
