@@ -13,6 +13,8 @@
     - [System Architecture](System-Architecture)
 
 ### Mechanical
+- Design Reference
+    - [Design Dimensions and Features Standard](Mechanical-Design-Dimensions-and-Features-Standard)
 
 ### Software
 - Requirements
