@@ -5,12 +5,14 @@
     - [Electronics Redesign Requirements](Electronics-Redesign-Requirements)
 
 ### Electronics
+- Design Reference
+    - [3D Component Library](ECAD-3D-Components-Library)
 - Manufacturing
     - [Generate ECAD Manufacturing Files](Generating-ECAD-Manufacturing-Files)
 - System
     - [System Architecture](System-Architecture)
 
-### Mechanics
+### Mechanical
 
 ### Software
 - Requirements
