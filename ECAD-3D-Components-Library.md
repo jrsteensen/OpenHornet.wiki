@@ -17,3 +17,9 @@
 
 ### WS2812-2020.step
 * Path: `../../../../lib/3D/WS2812-2020.step`
+
+### B3F-102x.step
+* Path: `../../../../lib/3D/B3F-102x.step`
+* Rotation: -90/0/0
+* Offset: 3.25/-2.25/0
+
