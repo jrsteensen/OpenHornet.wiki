@@ -16,7 +16,7 @@
 1) Fabrication Drawings
 1) Interconnect Diagrams
 1) Parts Lists
-1) Fabrication Files (DXFs & STLs)
+1) Fabrication Files (DXFs & 3MF)
 1) Electronics Manufacturing Files (Gerbers, P&P, etc.)
 
 ## Assembly Drawings
