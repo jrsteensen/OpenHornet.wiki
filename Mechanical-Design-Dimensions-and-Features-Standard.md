@@ -13,5 +13,10 @@ This page will document standard hole sizes and feature dimensions used within O
 * Tapered Hole: Blind, Ø .226 Minor, .185 Depth, Ø .236 Major
 
 ## MDF Screws
-### \#8 X 1.5L MDF SCREW  (McMaster PN: XXX)
+### \#8 MDF SCREW
+ * Model: 9025A11X
+ * .750 L: 9025A111
+ * 1.00 L: 9025A112
+ * 1.50 L: 9025A115
+ * 2.00 L: 9025A118
 * CSK Hole: Blind, Hole Ø .125, 1.50 Depth, CSK Ø .400, CSK Angle 82°, Drill Depth 118°
