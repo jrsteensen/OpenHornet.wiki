@@ -8,3 +8,6 @@ This page will document standard hole sizes and feature dimensions used within O
 
 ### \#6-32 HEAT SET INSERT (McMaster PN: XXX)
 * Tapered Hole: Blind, Ø .203 Minor, .150 Depth, Ø .219 Major
+
+### \#8-32 HEAT SET INSERT (McMaster PN: XXX)
+* Tapered Hole: Blind, Ø .226 Minor, .185 Depth, Ø .236 Major
