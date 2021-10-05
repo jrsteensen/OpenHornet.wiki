@@ -12,3 +12,6 @@
 1. Fold end of tube over to seal wire end.
 1. Slide another 1.5" shrink over original folded shrink.
 1. Shrink second piece of tube to seal unused conductors.
+
+### Prohibited Practices
+* Do not use wire nuts. Just don't. Please. Don't set your shiny new cockpit on fire.
