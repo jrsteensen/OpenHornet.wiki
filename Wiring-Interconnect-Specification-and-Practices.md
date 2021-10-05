@@ -1,7 +1,9 @@
 ## Minimum Electrical Conductor (Wire/Cable) Requirements
 
-* **Controller PCB to Switches:** 24 AWG stranded conductor min (.25mm²) (3.5A DC max per conductor)
-* **ABSIS/BL Bus:** 20 AWG stranded conductor min (.5mm²) (16A DC max per conductor)
+* **Controller PCB to Switches:** 24 AWG stranded conductor min (.25mm²) (3.5A DC max per conductor) 
+  * Stranded CAT5e/CAT6 acceptable if it meets the 24 AWG stranded minimum.
+* **ABSIS Bus:** 20 AWG stranded conductor min (.5mm²) (16A DC max per conductor)/6 conductor cable. (20/6 cable)
+* **Backlighting (BL) Bus:** 20 AWG stranded conductor min (.5mm²) (16A DC max per conductor)/4 conductor cable. (20/4 cable)
 
 ## Best Wiring Practices
 ### Terminating Unused Conductors
