@@ -7,7 +7,7 @@
 ### Electronics
 - Design Reference
     - [3D Component Library](ECAD-3D-Components-Library)
-    - [Wiring/Interconnect Spec](Wiring-Interconnect-Specification)
+    - [Wiring/Interconnect Spec/Practices](Wiring-Interconnect-Specification-and-Practices)
 - Manufacturing
     - [Generate ECAD Manufacturing Files](Generating-ECAD-Manufacturing-Files)
 - System
