@@ -1,3 +1,9 @@
+### Connector_Molex/Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical (BL BUS Connector)
+* Path: `../../../../lib/3D/039281023.stp`
+* Scale: 1/1/1
+* Rotation: 90/180/0
+* Offset: 0/-2.5/0
+
 ### Connector_Molex:Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical (BL BUS Connector)
 * Path: `../../../../lib/3D/39281043.stp`
 * Scale: 1/1/1
