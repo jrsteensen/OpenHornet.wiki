@@ -11,14 +11,6 @@
        |- Ejection Seat (ES)
     ```
 
-## Contents
-1) Assembly Drawings
-1) Fabrication Drawings
-1) Interconnect Diagrams
-1) Parts Lists
-1) Fabrication Files (DXFs & 3MF)
-1) Electronics Manufacturing Files (Gerbers, P&P, etc.)
-
 ## Assembly & Fabrication Drawings
 * Only the OH Drawing Template shall be used for all MCAD drawings.
 * All drawings will be arranged using third angle projection.
