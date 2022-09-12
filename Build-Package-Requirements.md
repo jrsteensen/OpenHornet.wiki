@@ -19,11 +19,11 @@
 1) Fabrication Files (DXFs & 3MF)
 1) Electronics Manufacturing Files (Gerbers, P&P, etc.)
 
-## Assembly Drawings
-TBD
-
-## Fabrication Drawings
-TBD
+## Assembly & Fabrication Drawings
+* All drawings will be arranged using third angle projection.
+* Standard notes shall be used, and tailored as required.
+* All lettering shall use upper case only, except where permitted (i.e. "mm" not "MM").
+* Use a parts list for each assembly in the drawing. (Fusion is not capable of additional dash-number columns.)
 
 ## Interconnect Diagrams
 TBD
