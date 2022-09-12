@@ -26,6 +26,12 @@
 * All lettering shall use upper case only, except where permitted (i.e. "mm" not "MM").
 * Use a parts list for each assembly in the drawing. (Fusion is not capable of additional dash-number columns.)
 
+### External document references:
+* All references to panel build: OH-SPEC-0001: Panels (Add actual flag note)
+* All drawings with an electronic component will refer to the appropriate interconnect. (Fill out with actual list of flag notes)
+
+
+
 ## Interconnect Diagrams
 TBD
 
