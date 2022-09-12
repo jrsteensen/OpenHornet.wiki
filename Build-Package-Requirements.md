@@ -32,7 +32,9 @@ TBD
 TBD
 
 ## Fabrication Files
-TBD
+### DXF Files
+### STL Files
+* All 3D Printed parts will have an STL file. They should be saved in an optimal print orientation to minimize the need for support material, and face against print bed when item is operator-facing.
 
 ## Electronics Manufacturing Files
 TBD
