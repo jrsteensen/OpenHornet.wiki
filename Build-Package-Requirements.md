@@ -20,6 +20,7 @@
 1) Electronics Manufacturing Files (Gerbers, P&P, etc.)
 
 ## Assembly & Fabrication Drawings
+* Only the OH Drawing Template shall be used for all MCAD drawings.
 * All drawings will be arranged using third angle projection.
 * Standard notes shall be used, and tailored as required.
 * All lettering shall use upper case only, except where permitted (i.e. "mm" not "MM").
