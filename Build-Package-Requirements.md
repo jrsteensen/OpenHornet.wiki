@@ -20,7 +20,7 @@
 * Do not section hardware (bearings, screws, fasteners, etc.)
 * Use "FN" for Find Number, "FL" for Flag Note.
 * Mark parts not to be ordered as "REF" or if included with another part as "PART OF FN x" where x is the FN of the part the sub-part is included with.
-
+* Initial revision shall be rev "-", not blank. 
 ### External document references:
 * All references to panel build: OH-SPEC-0001: Panels (Add actual flag note)
 * All drawings with an electronic component will refer to the appropriate interconnect. (Fill out with actual list of flag notes)
