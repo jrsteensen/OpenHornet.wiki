@@ -17,6 +17,7 @@
 * Standard notes shall be used, and tailored as required.
 * All lettering shall use upper case only, except where permitted (i.e. "mm" not "MM").
 * Use a parts list for each assembly in the drawing. (Fusion is not capable of additional dash-number columns.)
+* Do not section hardware (bearings, screws, fasteners, etc.)
 
 ### External document references:
 * All references to panel build: OH-SPEC-0001: Panels (Add actual flag note)
