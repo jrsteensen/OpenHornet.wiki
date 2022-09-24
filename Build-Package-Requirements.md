@@ -18,6 +18,8 @@
 * All lettering shall use upper case only, except where permitted (i.e. "mm" not "MM").
 * Use a parts list for each assembly in the drawing. (Fusion is not capable of additional dash-number columns.)
 * Do not section hardware (bearings, screws, fasteners, etc.)
+* Use "FN" for Find Number, "FL" for Flag Note.
+* Mark parts not to be ordered as "REF" or if included with another part as "PART OF FN x" where x is the FN of the part the sub-part is included with.
 
 ### External document references:
 * All references to panel build: OH-SPEC-0001: Panels (Add actual flag note)
