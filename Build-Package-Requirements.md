@@ -36,16 +36,16 @@ TBD
 ## Fabrication Files
 ### DXF Files
  * DXFs shall be named based upon the following criteria, where rev is the drawing revision. The first revision shall be "-":
-  * `<MATERIAL>_<MATERIAL COLOR, IF APPLICABLE>_<THICKNESS>_<PN>_<REV>.<VERSION NUMBER OF MODEL>.DXF`
+  * `<MATERIAL>_<MATERIAL COLOR, IF APPLICABLE>_<THICKNESS>_<PN>_<REV>_v<VERSION NUMBER OF MODEL>.DXF`
      * MDF_.750_OH1A3A2-28_-.55.dxf
-     * ACRYLIC_WHITE_.125_OH4A7-384_C.33.dxf
-     * ACRYLIC_CLEAR_.250_OH3A7-123_A.15.dxf
+     * ACRYLIC_WHITE_.125_OH4A7-384_C_v33.dxf
+     * ACRYLIC_CLEAR_.250_OH3A7-123_A_v15.dxf
 ### STL Files
  * All 3D Printed parts will have an STL file. They should be saved in an optimal print orientation to minimize the need for support material, and face against print bed when item is operator-facing.
  * STLs shall be saved in binary STL format.
  * Each file shall be named based upon the drawing revision and print type. The first revision shall be "-": 
-     * `FDM_<PN>_<REV>.<VERSION # OF MODEL>.stl` (i.e. FDM_OH1A1A1-483_-.22.stl)
-     * `RESIN_<PN>_<REV>.<VERSION # OF MODEL>.stl` (i.e. RESIN_OH1A1A2-374_-.27.stl)
+     * `FDM_<PN>_<REV>.<VERSION # OF MODEL>.stl` (i.e. FDM_OH1A1A1-483_-_v22.stl)
+     * `RESIN_<PN>_<REV>.<VERSION # OF MODEL>.stl` (i.e. RESIN_OH1A1A2-374_-_v27.stl)
 
 ## Electronics Manufacturing Files
 TBD
