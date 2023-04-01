@@ -1,3 +1,9 @@
+## Colors and Usage
+* NVIS Green A: Backlighting and Floodlighting
+* NVIS Green B: Green Indicators and Switch Illumination
+* NVIS Yellow: Warning Indicators
+* NVIS Red: Warning Indicators
+
 ## MIL-STD-3099
 Defines NVIS Green A, NVIS Green B, NVIS Yellow, NVIS Red, and NVIS White.
 ![image](https://user-images.githubusercontent.com/2449496/229313600-6f3f15b4-3aaf-4027-8cce-9cc7b6609078.png)
