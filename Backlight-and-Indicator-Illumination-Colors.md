@@ -27,6 +27,13 @@ Warning Indicators
 
 ![image](https://user-images.githubusercontent.com/2449496/229314636-9cf55ae7-bb9a-4efa-bd61-2a56be08e1fb.png)
 
+### NVIS White
+Floodlighting
+* RGB Value: 176, 176, 176
+* HEX Value: #B0B0B0
+
+![image](https://user-images.githubusercontent.com/2449496/229315301-d89ea3d7-f2aa-4ce8-8ebd-a5a1d2367fea.png)
+
 ## MIL-STD-3099
 Defines NVIS Green A, NVIS Green B, NVIS Yellow, NVIS Red, and NVIS White.
 ![image](https://user-images.githubusercontent.com/2449496/229313600-6f3f15b4-3aaf-4027-8cce-9cc7b6609078.png)
