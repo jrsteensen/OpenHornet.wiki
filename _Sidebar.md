@@ -21,6 +21,7 @@
 - Requirements
     - [General Software Requirements](General-Software-Requirements)
     - [DDI Software Requirements](DDI-Software-Requirements)
+    - [Illumination Colors](Backlight-and-Indicator-Illumination-Colors)
 
 ### Fabrication
 - Requirements
