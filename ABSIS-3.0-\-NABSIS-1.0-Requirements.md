@@ -36,4 +36,4 @@
 
 ## Reference
 ### Microcontroller Pinout
-![Microcontroller Pinout Chart](https://i.redd.it/eoaza0nnhgq91.jpg)
+![Microcontroller Pinout Chart](https://user-images.githubusercontent.com/2449496/230233289-c5232960-1995-4ffd-9a49-83890d9882e8.png)
