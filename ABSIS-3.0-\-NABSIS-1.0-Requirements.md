@@ -33,3 +33,7 @@
 
 ### Additional Features
 1. PWR Status LED for each bus (+3.3V, +5V, +12V, GND).
+
+## Reference
+### Microcontroller Pinout
+![Microcontroller Pinout Chart](https://i.redd.it/eoaza0nnhgq91.jpg)
