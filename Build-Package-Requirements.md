@@ -34,18 +34,29 @@ TBD
 TBD
 
 ## Fabrication Files
-### DXF Files
- * DXFs shall be named based upon the following criteria, where rev is the drawing revision. The first revision shall be "-":
-  * `<MATERIAL>_<MATERIAL COLOR, IF APPLICABLE>_<THICKNESS>_<PN>_<REV>_v<VERSION NUMBER OF MODEL>.DXF`
-     * MDF_.750_OH1A3A2-28_-.55.dxf
-     * ACRYLIC_WHITE_.125_OH4A7-384_C_v33.dxf
-     * ACRYLIC_CLEAR_.250_OH3A7-123_A_v15.dxf
-### STL Files
- * All 3D Printed parts will have an STL file. They should be saved in an optimal print orientation to minimize the need for support material, and face against print bed when item is operator-facing.
- * STLs shall be saved in binary STL format.
+ * In all cases, file extensions may be either upper or lower case, i.e. `.SVG` vs `.svg`.
+### SVG Files
+ * SVGs shall be named based upon the following criteria, where rev is the drawing revision. The first revision shall be "-":
+  * `<MATERIAL>_<MATERIAL COLOR, IF APPLICABLE>_<THICKNESS, IN DECIMAL INCHES>_<PN>_<DESCRIPTION>_<REV>_V<VERSION NUMBER OF MODEL>.SVG`
+     * MDF_.750_OH1A3A2-28_RIB 7B_-_V55.SVG
+     * ACRYLIC_WHITE_.125_OH4A7-384_PART DESCRIPTION 3_C_V33.SVG
+     * ACRYLIC_CLEAR_.250_OH3A7-123_PART DESCRIPTION 749_A_V15.SVG
+### 3MF Files
+ * All 3D Printed parts shall have an 3MF file. 
+ * They should be saved in an optimal print orientation to minimize the need for support material, and face against print bed when item is operator-facing. (This requirement is a _should_. It's not easy to do natively from F360.)
+ * 3MFs shall be saved with a `High` refinement.
  * Each file shall be named based upon the drawing revision and print type. The first revision shall be "-": 
-     * `FDM_<PN>_<REV>.<VERSION # OF MODEL>.stl` (i.e. FDM_OH1A1A1-483_-_v22.stl)
-     * `RESIN_<PN>_<REV>.<VERSION # OF MODEL>.stl` (i.e. RESIN_OH1A1A2-374_-_v27.stl)
+     * `FDM_<PN>_<DESCRIPTION>_<REV>_V<VERSION # OF MODEL>.3MF` (i.e. FDM_OH1A1A1-483_PART 2B_-_v22.3MF)
+     * `RESN_<PN>_<DESCRIPTION>_<REV>_V<VERSION # OF MODEL>.3MF` (i.e. RESN_OH1A1A2-374_PART 7A_-_v27.3MF)
+### STEP Files
+ * All machined or bent parts shall have a STEP file.
+ * Format to be STEP214.
+ * Each file shall be named based upon the drawing revision and print type. The first revision shall be "-": 
+     * `<PN>_<DESCRIPTION>_<REV>_V<VERSION # OF MODEL>.STEP` (i.e. FDM_OH1A1A1-483_PART 2B_-_v22.STEP)
+### PDF Files
+ * All decals or other traditionally ink printed parts shall have a vector-based PDF.
+ * Each file shall be named based upon the drawing revision and print type. The first revision shall be "-": 
+     * `<PN>_<DESCRIPTION>_<REV>_V<VERSION # OF MODEL>.PDF` (i.e. FDM_OH1A1A1-483_PART 2B_-_v22.PDF)
 
 ## Electronics Manufacturing Files
 TBD
