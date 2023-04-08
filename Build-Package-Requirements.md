@@ -34,7 +34,7 @@ TBD
 TBD
 
 ## Fabrication Files
- * In all cases, file extensions may be either upper or lower case, i.e. `.SVG` vs `.svg`.
+ * In all cases, file extensions may be either upper or lower case, i.e. `.SVG` or `.svg`.
 ### SVG Files
  * SVGs shall be named based upon the following criteria, where rev is the drawing revision. The first revision shall be "-":
   * `<MATERIAL>_<MATERIAL COLOR, IF APPLICABLE>_<THICKNESS, IN DECIMAL INCHES>_<PN>_<DESCRIPTION>_<REV>_V<VERSION NUMBER OF MODEL>.SVG`
