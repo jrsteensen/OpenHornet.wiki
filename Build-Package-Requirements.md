@@ -25,8 +25,8 @@
 ### External document references:
 * All references to panel build: OH-SPEC-0001: Panels (Add actual flag note)
 * All drawings with an electronic component will refer to the appropriate interconnect. (Fill out with actual list of flag notes)
-
-
+### Items to verify on drawing revision:
+1. Uses latest flag note 2.
 
 ## Interconnect Diagrams
 TBD
