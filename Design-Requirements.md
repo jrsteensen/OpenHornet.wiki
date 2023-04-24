@@ -28,7 +28,7 @@ Panels shall consist of the following plys:
 * Light Plate and Legend Plate shall be bonded with Weld-On #4 or equivalent, then painted IAW FED-STD-595, 37038, Lusterless Black, prior to engraving.
 * Backplate shall be painted IAW FED-STD-595, 37038, Lusterless Black.
 * Bonded Light and Legend Plate assembly shall be assembled to the Back Plate with #6 screws, unless otherwise required for specific application.
-* Backplates shall be installed to consoles with #6 flathead screws with printed DZUS head replicas.
+* Backplates shall be installed to consoles with #8 flathead screws with printed DZUS head replicas.
 
 ## Panel Typography
 * Legend Panels shall be engraved to the minimum depth as specified by the material manufacturer.
