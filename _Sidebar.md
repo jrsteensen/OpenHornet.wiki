@@ -3,6 +3,8 @@
     - [Design Requirements](Design-Requirements)
     - [SIM CTRL Panel](SIM-CTRL-Panel)
     - [Electronics Redesign Requirements](Electronics-Redesign-Requirements)
+- Project FAQ
+    - [FAQ](OpenHornet-FAQ)
 
 ### Electronics
 - Design Reference
