@@ -5,6 +5,8 @@
 # Software
 1. Where is the OpenHornet software (Arduino sketches, etc) available from?
     - It is not yet available, as the Beta1 Release is strictly for hardware (structure/electronics), but will be released with a future release. We are hoping for community engagement and contribution on developing the software.
+1. What version of DCS-BIOS does OpenHornet use?
+    - We only support the FlightPanels branch of DCS-BIOS, available here: [DCSFlightpanels DCS-BIOS Fork](https://github.com/DCSFlightpanels/dcs-bios)
 
 # Getting Started
 1. Where are the CAD files?
