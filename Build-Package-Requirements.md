@@ -62,5 +62,13 @@ TBD
 ## Electronics Manufacturing Files
 TBD
 
+# HOWTOs
+## SVG
+  * Download the ...
+## 3MF
+  * In Fusion360: Use the 3D Print on the Utilities Tab...
+## STEP
+  * TBD
+
 # Beta1 Release Package Errata
 * A number of drawings may state manufacturing files are DXF/STL. We changed the requirement to use SVG and 3MF files mid-stream of drawing generation. We did not revise all the completed drawings (usually Note 2) to reflect this. They will be updated at their next revision on an attrition basis.
