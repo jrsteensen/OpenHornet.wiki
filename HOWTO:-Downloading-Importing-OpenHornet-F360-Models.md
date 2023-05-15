@@ -2,14 +2,15 @@ This document should help walk you through the steps of importing all of the Ope
 If you have any questions along the way, reach out via the #fusion360 channel in the OpenHornet official discord: https://discord.com/invite/G5PA5ju
 
 _Written by @jkkicks_
+_Edited by @jrsteensen/Noctum_
 
 ## Step 1: Download Fusion 360
-At this time, all MCAD files for the OpenHornet project are managed through Autodesk Fusion 360. If you do not already have a license, navigate to: https://www.autodesk.com/products/fusion-360/personal
-Scroll down on the page and click where it says “Get Started”
-If you don’t already have an account, this is when you will create one.
-Fill out the form on the next page to enroll you for the personal use version.
-After clicking “Next” a download page will pop up. Click the download link.
-Once your Fusion360 Installer has finished downloading, Open in and follow on screen instructions to finish downloading and installing Fusion for personal use.
+1. At this time, all MCAD files for the OpenHornet project are managed through Autodesk Fusion 360. If you do not already have a license, navigate to: https://www.autodesk.com/products/fusion-360/personal
+1. Scroll down on the page and click where it says “Get Started”
+1. If you don’t already have an account, this is when you will create one.
+1. Fill out the form on the next page to enroll you for the personal use version.
+1. After clicking “Next” a download page will pop up. Click the download link.
+1. Once your Fusion360 Installer has finished downloading, open it and follow on screen instructions to finish downloading and installing Fusion for personal use.
 
 ## Step 2: Download OpenHornet MCAD Files
 The OpenHornet CAD models can be imported to Fusion360 directly from the github at https://github.com/jrsteensen/OpenHornet. Just scroll down on the main page/README until the links are displayed.
