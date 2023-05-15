@@ -1,4 +1,5 @@
 This document should help walk you through the steps of importing all of the OpenHornet models into your personal install of Fusion360. If you do not yet have Fusion360 registered and installed your computer, start at Step 1. If you already have Fusion installed and registered, skip to Step 2.
+
 If you have any questions along the way, reach out via the #fusion360 channel in the OpenHornet official discord: https://discord.com/invite/G5PA5ju
 
 _Written by @jkkicks_
@@ -22,18 +23,14 @@ Each of these links contain all the required models for every part of the curren
   * RC: This contains the models required to build the Right Console
   * CT: This contains the models required to build the Center Tub
 
-Clicking one of these links will take you to an autodesk fusion archive page.	Some pages, especially the Top level model may appear to have trouble loading or show an error outright. This is normal for a project of this size.
-We recommend you click the “Open in Fusion 360” button in the top right
-Be patient! The site may show another error stating “Fusion 360 not detected” This is an error related to the browser not being able to detect your new install. You can open Fusion360 in the background or try a different browser to fix this. If the problem persists, reach out on the Fusion360 channel on the OpenHornet Discord server.
-
-Once the files are transferred to your Fusion360 install, a pop-up windows will ask where you would like to upload the models in your personal account.
-It is recommended that you create a dedicated “Project” to store all the models and an individual folder for each of the OpenHornet assemblies. You can create both projects and folders by clicking “Change Location” near the bottom of the screen.
-
-Files can also be downloaded as a Fusion360 archive file (.f3z). Just click “Download” in the top right corner of the website and select “Fusion 360 archive”.
-
-Once again patience is key here. The f3z file will be compiled and emailed to your supplied email where you can download to your computer. It can be imported to fusion by clicking the file icon in the top right corner of the Fusion360 application. Then click “Upload…”. See attached image below.
-
-Once the “Upload” window opens, select your newly downloaded .f3z file, designate a project and folder then click “Upload” The window may need to be moved to be able to see the “Upload” button at the bottom of the page.
+Clicking one of these links will take you to an Autodesk Fusion360 archive page. Some pages, especially the Top level model may appear to have trouble loading or show an error outright. This is normal for a project of this size.
+1. We recommend you click the “Open in Fusion 360” button in the top right
+1. Be patient! The site may show another error stating “Fusion 360 not detected” This is an error related to the browser not being able to detect your new install. You can open Fusion360 in the background or try a different browser to fix this. If the problem persists, reach out on the Fusion360 channel on the OpenHornet Discord server.
+1. Once the files are transferred to your Fusion360 install, a pop-up windows will ask where you would like to upload the models in your personal account.
+1. It is recommended that you create a dedicated “Project” to store all the models and an individual folder for each of the OpenHornet assemblies. You can create both projects and folders by clicking “Change Location” near the bottom of the screen.
+1. Files can also be downloaded as a Fusion360 archive file (.f3z). Just click “Download” in the top right corner of the website and select “Fusion 360 archive”.
+1. Once again patience is key here. The f3z file will be compiled and emailed to your supplied email where you can download to your computer. It can be imported to fusion by clicking the file icon in the top right corner of the Fusion360 application. Then click “Upload…”. See attached image below.
+1. Once the “Upload” window opens, select your newly downloaded .f3z file, designate a project and folder then click “Upload” The window may need to be moved to be able to see the “Upload” button at the bottom of the page.
 
 
 Note:
