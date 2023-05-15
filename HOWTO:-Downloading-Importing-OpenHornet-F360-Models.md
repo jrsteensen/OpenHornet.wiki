@@ -2,7 +2,7 @@ This document should help walk you through the steps of importing all of the Ope
 
 If you have any questions along the way, reach out via the #fusion360 channel in the OpenHornet official discord: https://discord.com/invite/G5PA5ju
 
-_Written by @jkkicks_
+_Written by @jkkicks_<br>
 _Edited by @jrsteensen/Noctum_
 
 ## Step 1: Download Fusion 360
