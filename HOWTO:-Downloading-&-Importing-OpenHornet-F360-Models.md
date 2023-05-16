@@ -33,9 +33,9 @@ Clicking one of these links will take you to an Autodesk Fusion360 archive page.
 1. Once the “Upload” window opens, select your newly downloaded .f3z file, designate a project and folder then click “Upload” The window may need to be moved to be able to see the “Upload” button at the bottom of the page.
 
 
-Note:
+### Note
 Either upload process can take anywhere from 5 minutes to 2 hours from start to finish depending on your internet connection as well as the specific assembly model you are uploading. Fusion360 may also be unresponsive while showing no indications that it is doing anything. This is a problem within Fusion360 itself.
 	
-If you see this and a spinning mouse wheel, it's normal. Grab a coffee. It might be a short while.
+If you see a spinning mouse wheel or (Not Responding) error, it's normal. Grab a coffee. It might be a short (long) while.
 
 Eventually a “Job Status” window will appear, showing you the current upload progress of each of the individual models in the assembly. This is the part that takes the longest.
