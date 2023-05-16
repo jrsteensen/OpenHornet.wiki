@@ -45,7 +45,7 @@ Each of these links contain all the required models for every part of the curren
 |---|---|
 | Top level | This contains the entire model for the OpenHornet project hardware |
 | UIP | This contains the models required to build the Upper Instrument Panel |
-| LIP | This contains the models required to build the Left Instrument Panel|
+| LIP | This contains the models required to build the Lower Instrument Panel|
 | LC |This contains the models required to build the Left Console |
 | RC |This contains the models required to build the Right Console |
 | CT | This contains the models required to build the Center Tub|
