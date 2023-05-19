@@ -31,6 +31,9 @@
 ### Fabrication
 - Requirements
     - [Build Package Requirements](Build-Package-Requirements)
+- HOWTOs
+    - Revising Drawings (TBD)
+    - [Generating Manufacturing Files](HOWTO:-Generating-Fusion360-Manufacturing-Files)
 - Finishing
     - [Finishing Specs](Finish-Spec)
     - [Finishing Tutorial](Finishing-Tutorial)
