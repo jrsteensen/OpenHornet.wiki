@@ -50,3 +50,8 @@
 4. Click `OK` and navigate to the proper folder in your forked repo's `Release` folder.
     - If the manufacturing folder has not yet been created in the drawing's folder, create it now. All manufacturing files for this assembly will go directly into this folder.
 5. Name the SVG per the [build package requirements](https://github.com/jrsteensen/OpenHornet/wiki/build-package-requirements#svg-files) and click `Save`.
+6. Hide the part by right clicking on it in the browser, and selecting `Hide`. (NOTE: It's important to do it this way so you hide the component instead of the body.)
+7. Select the next part, and repeat the process from step 3.1.1. Repeat this cycle until all 2D flat parts have been completed for this assembly.
+
+### 3.2. 3MF Files
+1. 
