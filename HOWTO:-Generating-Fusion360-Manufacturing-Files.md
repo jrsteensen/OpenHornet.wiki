@@ -1,3 +1,6 @@
+> ### :information_source: INFO
+> It is recommended you review the [build package requirements](build-package-requirements) and become familiar with the naming conventions within it prior to contributing Manufacturing files.
+
 ##### TABLE OF CONTENTS
 - [Installing required addons to Fusion](#installing-required-addons-to-fusion)
 - [Preparation](#preparation)
@@ -5,28 +8,22 @@
   * [Setting up your local GitHub fork for PRs](#setting-up-your-local-github-fork-for-prs)
   * [Pick and claim your issue](#pick-and-claim-your-issue)
 
-> ### :information_source: INFO
-> It is recommended you review the [build package requirements](build-package-requirements) and become familiar with the naming conventions within.
-
-## Installing required addons to Fusion
+## 1. Installing required addons to Fusion
 > ### :information_source: INFO
 > This section only has to be completed once prior to starting any manufacturing file generation the first time.
-1. Download and install the Shaper Origin plugin (used for generating SVG files,) then restart Fusion. - [Download Link](https://apps.autodesk.com/FUSION/en/Detail/Index?id=3662665235866169729&os=Win64&appLang=en)
+1.1. Download and install the Shaper Origin plugin (used for generating SVG files,) then restart Fusion. - [Download Link](https://apps.autodesk.com/FUSION/en/Detail/Index?id=3662665235866169729&os=Win64&appLang=en)
   ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/5b6987b2-0eba-42ae-865a-6147bad8bbe9)
-2. Once installed, you should see the following on the Utilities tab of Fusion.
+1.2. Once installed, you should see the following on the Utilities tab of Fusion.
 
     ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/b5bbf108-bce7-4085-879f-be6edf37cb6e)
-## Preparation
+## 2. Preparation
 
-### Verify you have access to the OpenHornet F360 repository
+### 2.1. Verify you have access to the OpenHornet F360 repository
 > ### ⚠️ WARNING
 > Do not submit any previously generated manufacturing file that was not created from the latest models in the OH F360 repository. Only submit manufacturing files generated directly from the OH A360 Repository. This will prevent out-of-date or otherwise incorrect manufacturing files from being included with the release.
 1. Fire up Fusion and check that you are accessing the OpenHornet repo.
   ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/44b2581e-7a59-41ba-87fd-12e71c31218b)
   - If you do not, PM Noctum on the OH Discord and request access. He will need the email address you registered with Fusion to provide you access.
-
-> ### ⚠️ WARNING
-> Direct access to the repo is a privilege. Protecting the integrity of the data package is vitally important to OpenHornet. DO NOT save anything unless you are actively working an issue you have been approved to be working on. Saving a low level component takes about 2 hours to update all the upper assemblies through the top level assembly. 
 
 ### Setting up your local GitHub fork for PRs
 1. Please follow steps 1 thru 4 of the [Contributing Wiki Page](Contributing). 
@@ -36,5 +33,9 @@
 2. Make a comment on the issue of: `IN PROGRESS: <INSERT YOUR DISCORD USERNAME>`
 
 ## Generating the Manufacturing (MFG) files
+1. Open the assembly you are going to generate MFG files for, and right click on the top level of the browser and click `Read-Only for Me`.
+> ### ⚠️ WARNING
+> Direct access to the repo is a privilege. Protecting the integrity of the data package is vitally important to OpenHornet. DO NOT save anything unless you are actively working an issue you have been approved to be working on that requires file modification. Generating manufacturing files does not. So please don't. Saving a low level component takes about 2 hours to update all the upper assemblies through the top level assembly. 
 ### SVG Files
+1. 
 
