@@ -9,8 +9,8 @@
     - We only support the FlightPanels branch of DCS-BIOS, available here: [DCSFlightpanels DCS-BIOS Fork](https://github.com/DCSFlightpanels/dcs-bios)
 
 # Getting Started
-1. Where are the CAD files?
-    - The CAD files are available from the #announcements channel in our discord server.
+1. Where are the MCAD/Fusion 360 files?
+    - [HOWTO: Downloading & Importing OpenHornet F360 Models](https://github.com/jrsteensen/OpenHornet/wiki/HOWTO:-Downloading-&-Importing-OpenHornet-F360-Models) 
 
 1. Where are the drawings?
     - They will be included in the Beta1 Release package, but the preliminary drawings can be found in the release folder of the beta1 branch on our GitHub repository.
