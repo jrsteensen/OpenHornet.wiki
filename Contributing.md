@@ -1,4 +1,3 @@
-# CONTRIBUTING
 This is TBD. Please feel free to propose ideas to flesh this out.
 
 ## Contributing to the OpenHornet Repository
