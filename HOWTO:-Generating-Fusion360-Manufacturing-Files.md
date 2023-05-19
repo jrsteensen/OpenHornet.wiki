@@ -1,5 +1,5 @@
 ## Installing required addons to Fusion
-> **Note**
+> ### :information_source: NOTE
 > This section only has to be completed once prior to starting any manufacturing file generation the first time.
 1. Download and install the Shaper Origin plugin (used for generating SVG files,) then restart Fusion. - [Download Link](https://apps.autodesk.com/FUSION/en/Detail/Index?id=3662665235866169729&os=Win64&appLang=en)
   ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/5b6987b2-0eba-42ae-865a-6147bad8bbe9)
@@ -12,5 +12,5 @@
 ## Start generating the manufacturing files
 - Pick your issue from the [beta1 project MFG File TODO column](https://github.com/users/jrsteensen/projects/3/views/1) and verify that nobody else has claimed it already.
 - Make a comment on the issue of: `IN PROGRESS: <INSERT YOUR DISCORD USERNAME>`
-> **Warning**
+> ### ⚠️ WARNING
 > Do not submit any previously generated manufacturing file that you have created from a F360 archive of the project. Only submit manufacturing files generated directly from the OH A360 Repository. This will prevent out-of-date or otherwise incorrect manufacturing files from being including with the release.
