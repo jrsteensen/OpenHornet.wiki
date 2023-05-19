@@ -1,1 +1,11 @@
-PLACEHOLDER
+## Installing required addons to Fusion
+- This section only has to be completed once prior to starting any manufacturing file generation the first time.
+1. Download and install the Shaper Origin plugin (used for generating SVG files,) then restart Fusion. - [Download Link](https://apps.autodesk.com/FUSION/en/Detail/Index?id=3662665235866169729&os=Win64&appLang=en)
+  ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/5b6987b2-0eba-42ae-865a-6147bad8bbe9)
+2. Once installed, you should see the following on the Utilities tab of Fusion.
+  <INSERT IMAGE OF UTILITIES TAB AND OPEN SHAPER ORIGIN PLUGIN>
+
+## Setting up your local GitHub fork for PRs
+- Please follow steps 1 thru 4 of the [Contributing Wiki Page](Contributing)
+
+## 
