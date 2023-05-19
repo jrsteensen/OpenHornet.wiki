@@ -4,13 +4,23 @@
 1. Download and install the Shaper Origin plugin (used for generating SVG files,) then restart Fusion. - [Download Link](https://apps.autodesk.com/FUSION/en/Detail/Index?id=3662665235866169729&os=Win64&appLang=en)
   ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/5b6987b2-0eba-42ae-865a-6147bad8bbe9)
 2. Once installed, you should see the following on the Utilities tab of Fusion.
-  ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/b5bbf108-bce7-4085-879f-be6edf37cb6e)
 
-## Setting up your local GitHub fork for PRs
-- Please follow steps 1 thru 4 of the [Contributing Wiki Page](Contributing).
+    ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/b5bbf108-bce7-4085-879f-be6edf37cb6e)
+## Preparation
 
-## Start generating the manufacturing files
+### Verify you have access to the OpenHornet F360 repository
+> ### ⚠️ WARNING
+> Do not submit any previously generated manufacturing file that was not created from the latest models in the OH F360 repository. Only submit manufacturing files generated directly from the OH A360 Repository. This will prevent out-of-date or otherwise incorrect manufacturing files from being included with the release.
+1. Fire up Fusion and check that you are accessing the OpenHornet repo.
+  ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/44b2581e-7a59-41ba-87fd-12e71c31218b)
+  - If you do not, PM Noctum on the OH Discord and request access. He will need the email address you registered with Fusion to provide you access.
+
+> ### ⚠️ WARNING
+> Direct access to the repo is a privilege. Protecting the integrity of the data package is vitally important to OpenHornet. DO NOT save anything unless you are actively working an issue you have been approved to be working on. Saving a low level component takes about 2 hours to update all the upper assemblies through the top level assembly. 
+
+### Setting up your local GitHub fork for PRs
+- Please follow steps 1 thru 4 of the [Contributing Wiki Page](Contributing). 
+
+### Pick and claim your issue
 - Pick your issue from the [beta1 project MFG File TODO column](https://github.com/users/jrsteensen/projects/3/views/1) and verify that nobody else has claimed it already.
 - Make a comment on the issue of: `IN PROGRESS: <INSERT YOUR DISCORD USERNAME>`
-> ### ⚠️ WARNING
-> Do not submit any previously generated manufacturing file that you have created from a F360 archive of the project. Only submit manufacturing files generated directly from the OH A360 Repository. This will prevent out-of-date or otherwise incorrect manufacturing files from being included with the release.
