@@ -49,4 +49,4 @@
   ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/ceadd83b-8184-4fa7-9fb9-121f2253eaaa)
 4. Click `OK` and navigate to the proper folder in your forked repo's `Release` folder.
     - If the manufacturing folder has not yet been created in the drawing's folder, create it now. All manufacturing files for this assembly will go directly into this folder.
-5. Name the SVG per the [build package requirements](build-package-requirements) and click `Save`.
+5. Name the SVG per the [build package requirements](https://github.com/jrsteensen/OpenHornet/wiki/build-package-requirements#svg-files) and click `Save`.
