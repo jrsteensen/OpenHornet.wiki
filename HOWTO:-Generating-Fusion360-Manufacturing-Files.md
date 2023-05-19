@@ -19,8 +19,10 @@
 > Direct access to the repo is a privilege. Protecting the integrity of the data package is vitally important to OpenHornet. DO NOT save anything unless you are actively working an issue you have been approved to be working on. Saving a low level component takes about 2 hours to update all the upper assemblies through the top level assembly. 
 
 ### Setting up your local GitHub fork for PRs
-- Please follow steps 1 thru 4 of the [Contributing Wiki Page](Contributing). 
+1. Please follow steps 1 thru 4 of the [Contributing Wiki Page](Contributing). 
 
 ### Pick and claim your issue
-- Pick your issue from the [beta1 project MFG File TODO column](https://github.com/users/jrsteensen/projects/3/views/1) and verify that nobody else has claimed it already.
-- Make a comment on the issue of: `IN PROGRESS: <INSERT YOUR DISCORD USERNAME>`
+1. Pick your issue from the [beta1 project MFG File TODO column](https://github.com/users/jrsteensen/projects/3/views/1) and verify that nobody else has claimed it already.
+2. Make a comment on the issue of: `IN PROGRESS: <INSERT YOUR DISCORD USERNAME>`
+
+
