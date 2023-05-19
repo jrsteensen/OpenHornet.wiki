@@ -11,11 +11,15 @@
 ## 1. Installing required addons to Fusion
 > ### :information_source: INFO
 > This section only has to be completed once prior to starting any manufacturing file generation the first time.
-1.1. Download and install the Shaper Origin plugin (used for generating SVG files,) then restart Fusion. - [Download Link](https://apps.autodesk.com/FUSION/en/Detail/Index?id=3662665235866169729&os=Win64&appLang=en)
-  ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/5b6987b2-0eba-42ae-865a-6147bad8bbe9)
-1.2. Once installed, you should see the following on the Utilities tab of Fusion.
+
+1. Download and install the Shaper Origin plugin (used for generating SVG files,) then restart Fusion. - [Download Link](https://apps.autodesk.com/FUSION/en/Detail/Index?id=3662665235866169729&os=Win64&appLang=en)
+
+    ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/5b6987b2-0eba-42ae-865a-6147bad8bbe9)
+
+2. Once installed, you should see the following on the Utilities tab of Fusion.
 
     ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/b5bbf108-bce7-4085-879f-be6edf37cb6e)
+
 ## 2. Preparation
 
 ### 2.1. Verify you have access to the OpenHornet F360 repository
@@ -25,17 +29,24 @@
   ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/44b2581e-7a59-41ba-87fd-12e71c31218b)
   - If you do not, PM Noctum on the OH Discord and request access. He will need the email address you registered with Fusion to provide you access.
 
-### Setting up your local GitHub fork for PRs
+### 2.2. Setting up your local GitHub fork for PRs
 1. Please follow steps 1 thru 4 of the [Contributing Wiki Page](Contributing). 
 
-### Pick and claim your issue
+### 2.3. Pick and claim your issue
 1. Pick your issue from the [beta1 project MFG File TODO column](https://github.com/users/jrsteensen/projects/3/views/1) and verify that nobody else has claimed it already.
 2. Make a comment on the issue of: `IN PROGRESS: <INSERT YOUR DISCORD USERNAME>`
 
-## Generating the Manufacturing (MFG) files
-1. Open the assembly you are going to generate MFG files for, and right click on the top level of the browser and click `Read-Only for Me`.
+## 3. Generating the Manufacturing (MFG) files
 > ### ⚠️ WARNING
 > Direct access to the repo is a privilege. Protecting the integrity of the data package is vitally important to OpenHornet. DO NOT save anything unless you are actively working an issue you have been approved to be working on that requires file modification. Generating manufacturing files does not. So please don't. Saving a low level component takes about 2 hours to update all the upper assemblies through the top level assembly. 
-### SVG Files
-1. 
+- Open the assembly you are going to generate MFG files for, and right click on the top level of the browser and click `Read-Only for Me`.
 
+### 3.1. SVG Files
+1. `Utilities Tab > Export to Shaper`
+2. Select `Advanced` checkbox and `Single Solid Body` for Input type.
+3. Select the "top" face of the part.
+    - This will automatically orient the SVG with the selected face to the Z+ plane.
+  ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/ceadd83b-8184-4fa7-9fb9-121f2253eaaa)
+4. Click `OK` and navigate to the proper folder in your forked repo's `Release` folder.
+    - If the manufacturing folder has not yet been created in the drawing's folder, create it now. All manufacturing files for this assembly will go directly into this folder.
+5. Name the SVG per the [build package requirements](build-package-requirements) and click `Save`.
