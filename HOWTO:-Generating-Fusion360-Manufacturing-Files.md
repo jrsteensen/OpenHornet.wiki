@@ -1,3 +1,10 @@
+##### TABLE OF CONTENTS
+- [Installing required addons to Fusion](#installing-required-addons-to-fusion)
+- [Preparation](#preparation)
+  * [Verify you have access to the OpenHornet F360 repository](#verify-you-have-access-to-the-openhornet-f360-repository)
+  * [Setting up your local GitHub fork for PRs](#setting-up-your-local-github-fork-for-prs)
+  * [Pick and claim your issue](#pick-and-claim-your-issue)
+
 ## Installing required addons to Fusion
 > ### :information_source: NOTE
 > This section only has to be completed once prior to starting any manufacturing file generation the first time.
