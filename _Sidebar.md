@@ -5,6 +5,9 @@
     - [Electronics Redesign Requirements](Electronics-Redesign-Requirements)
 - Project FAQ
     - [FAQ](OpenHornet-FAQ)
+- Project Templates
+    - TBD
+- [Contributing](Contributing)
 
 ### Electronics
 - Design Reference
