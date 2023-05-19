@@ -5,8 +5,11 @@
   * [Setting up your local GitHub fork for PRs](#setting-up-your-local-github-fork-for-prs)
   * [Pick and claim your issue](#pick-and-claim-your-issue)
 
+> ### :information_source: INFO
+> It is recommended you review the [build package requirements](build-package-requirements) and become familiar with the naming conventions within.
+
 ## Installing required addons to Fusion
-> ### :information_source: NOTE
+> ### :information_source: INFO
 > This section only has to be completed once prior to starting any manufacturing file generation the first time.
 1. Download and install the Shaper Origin plugin (used for generating SVG files,) then restart Fusion. - [Download Link](https://apps.autodesk.com/FUSION/en/Detail/Index?id=3662665235866169729&os=Win64&appLang=en)
   ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/5b6987b2-0eba-42ae-865a-6147bad8bbe9)
@@ -32,4 +35,6 @@
 1. Pick your issue from the [beta1 project MFG File TODO column](https://github.com/users/jrsteensen/projects/3/views/1) and verify that nobody else has claimed it already.
 2. Make a comment on the issue of: `IN PROGRESS: <INSERT YOUR DISCORD USERNAME>`
 
+## Generating the Manufacturing (MFG) files
+### SVG Files
 
