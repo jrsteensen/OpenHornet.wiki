@@ -2,11 +2,14 @@
 > It is recommended you review the [build package requirements](build-package-requirements) and become familiar with the naming conventions within it prior to contributing Manufacturing files.
 
 ##### TABLE OF CONTENTS
-- [Installing required addons to Fusion](#installing-required-addons-to-fusion)
-- [Preparation](#preparation)
-  * [Verify you have access to the OpenHornet F360 repository](#verify-you-have-access-to-the-openhornet-f360-repository)
-  * [Setting up your local GitHub fork for PRs](#setting-up-your-local-github-fork-for-prs)
-  * [Pick and claim your issue](#pick-and-claim-your-issue)
+- [1. Installing required addons to Fusion](#1-installing-required-addons-to-fusion)
+- [2. Preparation](#2-preparation)
+  * [2.1. Verify you have access to the OpenHornet F360 repository](#21-verify-you-have-access-to-the-openhornet-f360-repository)
+  * [2.2. Setting up your local GitHub fork for PRs](#22-setting-up-your-local-github-fork-for-prs)
+  * [2.3. Pick and claim your issue](#23-pick-and-claim-your-issue)
+- [3. Generating the Manufacturing (MFG) files](#3-generating-the-manufacturing--mfg--files)
+  * [3.1. SVG Files](#31-svg-files)
+  * [3.2. 3MF Files](#32-3mf-files)
 
 ## 1. Installing required addons to Fusion
 > ### :information_source: INFO
