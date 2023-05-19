@@ -7,7 +7,7 @@
   \<INSERT IMAGE OF UTILITIES TAB AND OPEN SHAPER ORIGIN PLUGIN\>
 
 ## Setting up your local GitHub fork for PRs
-- Please follow steps 1 thru 4 of the [Contributing Wiki Page](Contributing)
+- Please follow steps 1 thru 4 of the [Contributing Wiki Page](Contributing).
 
 ## Start generating the manufacturing files
 - Pick your issue from the [beta1 project MFG File TODO column](https://github.com/users/jrsteensen/projects/3/views/1) and verify that nobody else has claimed it already.
