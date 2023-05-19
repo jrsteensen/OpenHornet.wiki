@@ -8,4 +8,6 @@ NOTE: This section only has to be completed once prior to starting any manufactu
 ## Setting up your local GitHub fork for PRs
 - Please follow steps 1 thru 4 of the [Contributing Wiki Page](Contributing)
 
-## 
+## Start generating the manufacturing files
+- Pick your issue from the [beta1 project MFG File TODO column](https://github.com/users/jrsteensen/projects/3/views/1) and verify that nobody else has claimed it already.
+- Make a comment on the issue of: `IN PROGRESS: <INSERT YOUR DISCORD USERNAME>`
