@@ -10,7 +10,7 @@
 - [3. Generating the Manufacturing (MFG) files](#3-generating-the-manufacturing--mfg--files)
   * [3.1. SVG Files](#31-svg-files)
     + [3.1.a Parts with warning stripes](#31a-parts-with-warning-stripes)
-    + [3.1.b MDF parts with angled edge cuts](#31b-MDF-parts-with-angled-edge-cuts)
+    + [3.1.b MDF parts with angled edge cuts](#31b-mdf-parts-with-angled-edge-cuts)
   * [3.2. 3MF Files](#32-3mf-files)
 
 ## 1. Installing required addons to Fusion
@@ -67,7 +67,9 @@
 2. Instead, select whichever face provides a full stock material length as the Z+ face.
 ### 3.2. 3MF Files
 1. `Utilities Tab>3D Print`
-    ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/48563892-a5af-4dc3-a2ad-84b2f134c5b6)
+
+![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/48563892-a5af-4dc3-a2ad-84b2f134c5b6)
+
 2. Configuration
     1. Format: `3MF`.
     2. Refinement: `High`.
