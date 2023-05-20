@@ -82,3 +82,13 @@
     3. Click `Save`
 4. Hide the part by right clicking on it in the browser, and selecting `Hide`. (NOTE: It's important to do it this way so you hide the component instead of the body.)
 5. Select the next part, and repeat the process from step 3.2.1. Repeat this cycle until all 3D printed parts have been completed for this assembly.
+### 3.3. STEP files
+### 3.4. Decal (PDF) files
+## 4. Self-Review
+1. Verify against drawing parts list that all the relevant manufacturing files have been created.
+1. Open each SVG in your browser and compare against part to ensure it appears the same and its filename is correct.
+1. Open each 3MF in a slicer of your choice and verify geometry matches F360 model and its filename is correct.
+1. Open each STEP in a STEP file viewer of your choice and verify geometry matches F360 model and its filename is correct.
+## 5. Submission
+1. Create a github PR against the beta 1 branch with the manufacturing files located in correct location of the release folder.
+1. Request a review of the PR.
