@@ -128,6 +128,6 @@
 
 ## 5. Submission
 1. Complete steps 5 thru 8 of the [Contributing Wiki Page](Contributing)
-  1. Create a github PR against the beta 1 branch with the manufacturing files located in correct location of the release folder.
-  1. Reference the applicable issue in the PR by typing the `#<issue number>` in the body.
-  1. Request a review of the PR.
+    1. Create a github PR against the beta 1 branch with the manufacturing files located in correct location of the release folder.
+    1. Reference the applicable issue in the PR by typing the `#<issue number>` in the body.
+    1. Request a review of the PR.
