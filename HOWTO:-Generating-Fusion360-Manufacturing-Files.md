@@ -10,7 +10,7 @@
 - [3. Generating the Manufacturing (MFG) files](#3-generating-the-manufacturing--mfg--files)
   * [3.1. SVG Files](#31-svg-files)
     + [3.1.a Parts with warning stripes](#31a-parts-with-warning-stripes)
-    + [3.1.b MDF parts with angled edge cuts](#3.1.b-MDF-parts-with-angled-edge-cuts)
+    + [3.1.b MDF parts with angled edge cuts](#31b-MDF-parts-with-angled-edge-cuts)
   * [3.2. 3MF Files](#32-3mf-files)
 
 ## 1. Installing required addons to Fusion
