@@ -66,4 +66,16 @@
 1. These parts may not provide a large enough base if the apparent "top" face is selected.
 2. Instead, select whichever face provides a full stock material length as the Z+ face.
 ### 3.2. 3MF Files
-1. 
+1. `Utilities Tab>3D Print`
+2. Configuration
+  1. Format: `3MF`.
+  2. Refinement: `High`.
+  3. Deselect `Send to 3D Print Utility`.
+  4. Click `OK`.
+3. In the Fusion Save As dialog:
+  1. Name 3MF file IAW [build package requirements](https://github.com/jrsteensen/OpenHornet/wiki/build-package-requirements#3mf-files).
+  2. Navigate to the proper folder in your forked repo's `Release` folder.
+    - If the manufacturing folder has not yet been created in the drawing's folder, create it now. All manufacturing files for this assembly will go directly into this folder.
+  3. Click `Save`
+4. Hide the part by right clicking on it in the browser, and selecting `Hide`. (NOTE: It's important to do it this way so you hide the component instead of the body.)
+5. Select the next part, and repeat the process from step 3.2.1. Repeat this cycle until all 3D printed parts have been completed for this assembly.
