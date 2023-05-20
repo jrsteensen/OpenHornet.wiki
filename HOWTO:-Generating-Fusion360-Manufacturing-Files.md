@@ -10,6 +10,7 @@
   * [3.1. SVG Files](#31-svg-files)
     + [3.1.a Parts with warning stripes](#31a-parts-with-warning-stripes)
     + [3.1.b MDF parts with angled edge cuts](#31b-mdf-parts-with-angled-edge-cuts)
+    + [3.1.c Bent flat parts](#31c-bent-flat-parts)
   * [3.2. 3MF Files](#32-3mf-files)
   * [3.3. STEP files](#33-step-files)
   * [3.4. Decal (PDF) files](#34-decal--pdf--files)
