@@ -9,6 +9,7 @@
   * [2.3. Pick and claim your issue](#23-pick-and-claim-your-issue)
 - [3. Generating the Manufacturing (MFG) files](#3-generating-the-manufacturing--mfg--files)
   * [3.1. SVG Files](#31-svg-files)
+    + [3.1.a Parts with warning stripes](#31a-parts-with-warning-stripes)
   * [3.2. 3MF Files](#32-3mf-files)
 
 ## 1. Installing required addons to Fusion
