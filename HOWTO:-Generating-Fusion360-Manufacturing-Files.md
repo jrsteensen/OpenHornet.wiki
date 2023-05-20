@@ -61,5 +61,8 @@
   1. First, generate the SVG per 3.1.
   2. Generate a second SVG by selecting `Faces` for the `Input Type` then selecting the faces of all the warning stripes.
   3. Use [inkscape](https://inkscape.org/release/inkscape-1.2.2/windows/64-bit/msi/dl/) or similar vector graphics editing program to manually insert the warning stripes to the correct location.
+#### 3.1.b MDF parts with angled edge cuts
+1. These parts may not provide a large enough base if the apparent "top" face is selected.
+2. Instead, select whichever face provides a full stock material length as the Z+ face.
 ### 3.2. 3MF Files
 1. 
