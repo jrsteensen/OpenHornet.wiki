@@ -1,7 +1,6 @@
 > ### :information_source: INFO
 > It is recommended you review the [build package requirements](build-package-requirements) and become familiar with the naming conventions within it prior to contributing Manufacturing files.
 
-##### TABLE OF CONTENTS
 - [1. Installing required addons to Fusion](#1-installing-required-addons-to-fusion)
 - [2. Preparation](#2-preparation)
   * [2.1. Verify you have access to the OpenHornet F360 repository](#21-verify-you-have-access-to-the-openhornet-f360-repository)
@@ -12,6 +11,10 @@
     + [3.1.a Parts with warning stripes](#31a-parts-with-warning-stripes)
     + [3.1.b MDF parts with angled edge cuts](#31b-mdf-parts-with-angled-edge-cuts)
   * [3.2. 3MF Files](#32-3mf-files)
+  * [3.3. STEP files](#33-step-files)
+  * [3.4. Decal (PDF) files](#34-decal--pdf--files)
+- [4. Self-Review](#4-self-review)
+- [5. Submission](#5-submission)
 
 ## 1. Installing required addons to Fusion
 > ### :information_source: INFO
