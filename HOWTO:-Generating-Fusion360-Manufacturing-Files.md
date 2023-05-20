@@ -59,7 +59,7 @@
 #### 3.1.a Parts with warning stripes
 1. For some reason, the parts with the yellow warning stripes do not export the warning stripes using this method. 
   1. First, generate the SVG per 3.1.
-  2. Generate a second SVG by selecting the faces.
+  2. Generate a second SVG by selecting `Faces` for the `Input Type` then selecting the faces of all the warning stripes.
   3. Use [inkscape](https://inkscape.org/release/inkscape-1.2.2/windows/64-bit/msi/dl/) or similar vector graphics editing program to manually insert the warning stripes to the correct location.
 ### 3.2. 3MF Files
 1. 
