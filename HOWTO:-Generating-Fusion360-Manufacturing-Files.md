@@ -42,6 +42,10 @@
 
 ### 2.3. Pick and claim your issue
 1. Pick your issue from the [beta1 project MFG File TODO column](https://github.com/users/jrsteensen/projects/3/views/1) and verify that nobody else has claimed it already.
+> ### ⚠️ CAUTION
+> If the issue has the `STATUS: BLOCKED` label, skip it - there is an outstanding issue that is blocking it and it must be resolved first.
+> ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/fd6d5e06-ed5a-46d2-b6a6-1b8846a03bc5)
+
 2. Make a comment on the issue of: `IN PROGRESS: <INSERT YOUR DISCORD USERNAME>`
 
 ## 3. Generating the Manufacturing (MFG) files
@@ -60,14 +64,25 @@
 5. Name the SVG per the [build package requirements](https://github.com/jrsteensen/OpenHornet/wiki/build-package-requirements#svg-files) and click `Save`.
 6. Hide the part by right clicking on it in the browser, and selecting `Hide`. (NOTE: It's important to do it this way so you hide the component instead of the body.)
 7. Select the next part, and repeat the process from step 3.1.1. Repeat this cycle until all 2D flat parts have been completed for this assembly.
+
 #### 3.1.a Parts with warning stripes
 1. For some reason, the parts with the yellow warning stripes do not export the warning stripes using this method. 
   1. First, generate the SVG per 3.1.
   2. Generate a second SVG by selecting `Faces` for the `Input Type` then selecting the faces of all the warning stripes.
   3. Use [inkscape](https://inkscape.org/release/inkscape-1.2.2/windows/64-bit/msi/dl/) or similar vector graphics editing program to manually insert the warning stripes to the correct location.
+
 #### 3.1.b MDF parts with angled edge cuts
+> ### ℹ️ NOTE
+> Only 7 parts of the pit should meet this criteria: The 4X canopy rails (L/R Console and LIP,) 2X L/R Console Internal Aft Bulkheads, and the Center Tub Internal Wall
 1. These parts may not provide a large enough base if the apparent "top" face is selected.
 2. Instead, select whichever face provides a full stock material length as the Z+ face.
+3. If a face that is not the top face as oriented when assembled is used, note the orientation of the model in the file name (i.e. `_BOTTOM_FACE_` in the description after the initial name.
+
+#### 3.1.c Bent flat parts
+> ### ℹ️ NOTE
+> Only 5X parts of this pit should meet this criteria: L/R skins of the seat bucket, the cover below the headrest, L/R internal skins between the L/R consoles and LIP. The external skins and seat bucket back skin will be simply built to fit, and not be given a dimensioned flat pattern at this time.
+1. TBD
+
 ### 3.2. 3MF Files
 1. `Utilities Tab>3D Print`
 
@@ -85,13 +100,33 @@
     3. Click `Save`
 4. Hide the part by right clicking on it in the browser, and selecting `Hide`. (NOTE: It's important to do it this way so you hide the component instead of the body.)
 5. Select the next part, and repeat the process from step 3.2.1. Repeat this cycle until all 3D printed parts have been completed for this assembly.
+
 ### 3.3. STEP files
+1. Right-click on the part in the model and select `Find in Browser`
+2. Left-click on the body of the part in the browser.
+    ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/1ccd0643-c4db-4a92-ae6d-79f713dd6394)
+3. Select `File>Export...`
+4. In the Export Dialog:
+    1. Name STEP file IAW [build package requirements](https://github.com/jrsteensen/OpenHornet/wiki/Build-Package-Requirements#step-files).
+    2. Navigate to the proper folder in your forked repo's `Release` folder.
+      - If the manufacturing folder has not yet been created in the drawing's folder, create it now. All manufacturing files for this assembly will go directly into this folder.
+    3. Click `Export`
+5. Hide the part by right clicking on it in the browser, and selecting `Hide`. (NOTE: It's important to do it this way so you hide the component instead of the body.)
+6. Select the next part, and repeat the process from step 3.2.1. Repeat this cycle until all 3D printed parts have been completed for this assembly.
+
 ### 3.4. Decal (PDF) files
+1. Identify that a decal is required from the drawing (i.e. `-9XXX` part number`)
+2. Find the decal's .PDF file in the correct artwork>end item folder (i.e. OpenHornet>artwork>Left Console)
+3. Copy it to the proper folder in your forked repo's `Release` folder.
+
 ## 4. Self-Review
 1. Verify against drawing parts list that all the relevant manufacturing files have been created.
 1. Open each SVG in your browser and compare against part to ensure it appears the same and its filename is correct.
 1. Open each 3MF in a slicer of your choice and verify geometry matches F360 model and its filename is correct.
 1. Open each STEP in a STEP file viewer of your choice and verify geometry matches F360 model and its filename is correct.
+
 ## 5. Submission
-1. Create a github PR against the beta 1 branch with the manufacturing files located in correct location of the release folder.
-1. Request a review of the PR.
+1. Complete steps 5 thru 8 of the [Contributing Wiki Page](Contributing)
+  1. Create a github PR against the beta 1 branch with the manufacturing files located in correct location of the release folder.
+  1. Reference the applicable issue in the PR by typing the `#<issue number>` in the body.
+  1. Request a review of the PR.
