@@ -12,6 +12,7 @@
     + [3.2.a Parts with warning stripes](#32a-parts-with-warning-stripes)
     + [3.2.b MDF parts with angled edge cuts](#32b-mdf-parts-with-angled-edge-cuts)
     + [3.2.c Bent flat parts](#32c-bent-flat-parts)
+    + [3.2.d Parts with Countersunk (CSK) holes](#32d-parts-with-countersunk--csk--holes)
   * [3.3. 3MF Files](#33-3mf-files)
   * [3.4. STEP files](#34-step-files)
   * [3.5. Decal (PDF) files](#35-decal--pdf--files)
@@ -88,6 +89,20 @@ See (from your GitHub OH repo folder) `OpenHornet\release\OH1_Upper_Instrument_P
 > ### ℹ️ NOTE
 > Only 5X parts of this pit should meet this criteria: L/R skins of the seat bucket, the cover below the headrest, L/R internal skins between the L/R consoles and LIP. The external skins and seat bucket back skin will be simply built to fit, and not be given a dimensioned flat pattern at this time.
 1. TBD
+
+#### 3.2.d Parts with Countersunk (CSK) holes
+> ### ⚠️ CAUTION
+> Shaper Export utility cuts a hole based on the CSK size. We want just the center drill with the intent being the user does the CSK after.
+> Again, ensure you are `READ-ONLY FOR ME`!
+    ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/ec031c39-0116-4ef8-b72c-d8b04e965394)
+1. Hide the HW in all CSK holes.
+    ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/f4adce27-9455-4ee6-9030-1b0422b80ed6)  
+2. Select the inside surface of the CSKs.
+    ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/1d9f2da1-ff17-4ed2-b83d-0afb350785c8)
+3. Press the `delete` key.
+    ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/dfc342b9-a135-4434-bf08-b3a835924fcc)
+4. Repeat for all CSK holes.
+5. Export the part per normal starting at step 3.2.1
 
 ### 3.3. 3MF Files
 1. `Utilities Tab>3D Print`
