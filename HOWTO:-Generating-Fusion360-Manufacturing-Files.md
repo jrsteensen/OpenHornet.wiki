@@ -12,7 +12,7 @@
     + [3.2.a Parts with warning stripes](#32a-parts-with-warning-stripes)
     + [3.2.b MDF parts with angled edge cuts](#32b-mdf-parts-with-angled-edge-cuts)
     + [3.2.c Bent flat parts](#32c-bent-flat-parts)
-    + [3.2.d Parts with Countersunk (CSK) holes](#32d-parts-with-countersunk--csk--holes)
+    + [3.2.d Parts with Countersunk (CSK) holes](#32d-parts-with-countersunk-csk-holes)
   * [3.3. 3MF Files](#33-3mf-files)
   * [3.4. STEP files](#34-step-files)
   * [3.5. Decal (PDF) files](#35-decal--pdf--files)
@@ -94,15 +94,18 @@ See (from your GitHub OH repo folder) `OpenHornet\release\OH1_Upper_Instrument_P
 > ### ⚠️ CAUTION
 > Shaper Export utility cuts a hole based on the CSK size. We want just the center drill with the intent being the user does the CSK after.
 > Again, ensure you are `READ-ONLY FOR ME`!
-    ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/ec031c39-0116-4ef8-b72c-d8b04e965394)
 1. Hide the HW in all CSK holes.
-    ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/f4adce27-9455-4ee6-9030-1b0422b80ed6)  
 2. Select the inside surface of the CSKs.
-    ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/1d9f2da1-ff17-4ed2-b83d-0afb350785c8)
 3. Press the `delete` key.
-    ![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/dfc342b9-a135-4434-bf08-b3a835924fcc)
 4. Repeat for all CSK holes.
 5. Export the part per normal starting at step 3.2.1
+
+![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/a7092c8f-b7af-4e90-88ce-ef113abdaa3e) 
+![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/b67920b1-ce8f-490d-94e6-d380344387b8)
+![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/5e3c177d-e44f-4212-8955-dd3b9da8b188)
+![image](https://github.com/jrsteensen/OpenHornet/assets/2449496/9b799e15-a6f8-4884-9328-cf655717c9b4)
+
+
 
 ### 3.3. 3MF Files
 1. `Utilities Tab>3D Print`
