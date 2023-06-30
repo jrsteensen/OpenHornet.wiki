@@ -59,7 +59,7 @@ v1.0.0-beta.1: OpenHornet Takes Flight! (2025-03-22) <-- Insert into title field
 *
 *
 
-**Full Changelog**: `<link to full changelog>`
+**Full Changelog**: <link to full changelog>
 ```
 
 # Release Checklist Template
