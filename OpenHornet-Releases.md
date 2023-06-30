@@ -1,7 +1,27 @@
-
-## Versioning
+This page documents the OpenHornet release process.
+## General Information
+### Versioning
 * OpenHornet uses [Semantic Versioning 2.0.0](https://semver.org/), i.e. `v1.3.4`
 * Beta releases shall be suffixed to the version, i.e. `v1.0.0-beta.3`
+## Basic Workflow
+* All references to branch are the working new milestone branch (i.e. v1.0.0-beta.2)
+1. Generate an issue named `<VERSION> Release Checklist`.
+1. Copy the release checklist template from this page into the issue, and begin filling it out.
+1. Ensure all needed changes are in the working milestone branch.
+1. Verify all changed drawings, MCAD and ECAD manufacturing files are in the `release` folder of the branch.
+1. Verify README.MD is updated in the `release` folder and all URLs are updated as appropriate.
+1. Verify CHANGELOG.MD is updated in the `release` folder.
+1. Verify LICENSE.MD is updated in the `release` folder.
+1. Set version milestone on Fusion models in Fusion repository, named same as release version.
+1. Generate, then add 3D PDF to release folder.
+1. Merge branch to Master branch.
+1. Generate Release from Master branch, using release note template on this page.
+1. Generate article on website for new release with appropriate details.
+1. Announce release on Discord **Announcements** channel.
+1. Close Release issue once checklist is completed.
+
+
+
 
 ## Release Notes
 * Omit any sections without entries. (i.e. if no Breaking Changes, delete the Breaking Changes section.)
@@ -63,3 +83,5 @@ v1.0.0-beta.1: OpenHornet Takes Flight! (2025-03-22) <-- Insert into title field
 ```
 
 # Release Checklist Template
+Update Documentation
+Generate README PDF from /release/README.md
