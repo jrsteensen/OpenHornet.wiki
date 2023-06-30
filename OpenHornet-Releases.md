@@ -3,7 +3,7 @@ This page documents the OpenHornet release process.
 ## Table Of Contents
 - [General Information](#general-information)
   * [Versioning](#versioning)
-- [BetaX Lifecycle (Post-Beta1)](#betax-lifecycle--post-beta1-)
+- [BetaX Lifecycle (Post-Beta1)](#betax-lifecycle--post-beta1)
   * [BetaX Planning Phase](#betax-planning-phase)
   * [BetaX Hardware Development Phase](#betax-hardware-development-phase)
   * [BetaX Software Development Phase](#betax-software-development-phase)
