@@ -109,6 +109,29 @@ v1.0.0-beta.1: OpenHornet Takes Flight! (2025-03-22) <-- Insert into title field
 **Full Changelog**: <link to full changelog>
 ```
 
-# Release Checklist Template
-Update Documentation
-Generate README PDF from /release/README.md
+## Release Checklist 
+### Template
+```
+## Initial Preparation
+- [ ] Generate an issue named `<VERSION> Release Checklist`.
+- [ ] Copy the release checklist template from this page into the issue, and begin filling it out.
+- [ ] Ensure all needed changes are in the working milestone branch.
+
+## Compiling the Release
+- [ ] Verify all changed drawings, MCAD and ECAD manufacturing files are in the `release` folder of the branch.
+- [ ] Set version milestone on Fusion models in Fusion repository, named same as release version.
+- [ ] Verify README.MD is updated in the `release` folder and all URLs are updated as appropriate.
+- [ ] Verify CHANGELOG.MD is updated in the `release` folder.
+- [ ] Verify LICENSE.MD is updated in the `release` folder.
+- [ ] Convert README.MD, CHANGELOG.MD, and LICENSE.MD to PDF and add to `release` folder.
+- [ ] Generate 3D PDF from top level Fusion Model
+- [ ] Add 3D PDF to `release` folder.
+- [ ] Merge branch to Master branch.
+- [ ] Manually create Release Package ZIP file to attach to the release.
+- [ ] Generate Release from Master branch, using release note template on this page, and attaching the release ZIP.
+
+## Post-Release Actions
+- [ ] Generate article on website for new release with appropriate details.
+- [ ] Announce release on Discord **Announcements** channel.
+- [ ] Close this issue once checklist is completed.
+```
