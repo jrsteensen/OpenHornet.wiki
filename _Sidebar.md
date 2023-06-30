@@ -3,11 +3,10 @@
     - [Design Requirements](Design-Requirements)
     - [SIM CTRL Panel](SIM-CTRL-Panel)
     - [Electronics Redesign Requirements](Electronics-Redesign-Requirements)
-- Project FAQ
-    - [FAQ](OpenHornet-FAQ)
 - Project Templates
     - TBD
 - [Contributing](Contributing)
+- [Release Lifecycle & Preparation](https://github.com/jrsteensen/OpenHornet/wiki/OpenHornet-Releases)
 
 ### Electronics
 - Design Reference
