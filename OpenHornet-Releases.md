@@ -1,4 +1,30 @@
 This page documents the OpenHornet release process.
+
+## Table Of Contents
+- [General Information](#general-information)
+  * [Versioning](#versioning)
+- [BetaX Lifecycle (Post-Beta1)](#betax-lifecycle--post-beta1-)
+  * [BetaX Planning Phase](#betax-planning-phase)
+  * [BetaX Hardware Development Phase](#betax-hardware-development-phase)
+  * [BetaX Software Development Phase](#betax-software-development-phase)
+  * [BetaX Delivery Phase](#betax-delivery-phase)
+- [Basic Release Workflow](#basic-release-workflow)
+  * [Initial Preparation](#initial-preparation)
+  * [Compiling the Release](#compiling-the-release)
+  * [Post-Release Actions](#post-release-actions)
+- [Release Notes](#release-notes)
+    + [Title](#title)
+    + [Release Description](#release-description)
+    + [Breaking Changes](#breaking-changes)
+    + [New Features](#new-features)
+    + [Bug Fixes](#bug-fixes)
+    + [Improvements](#improvements)
+    + [Other Changes](#other-changes)
+    + [New Contributors](#new-contributors)
+  * [Template](#template)
+- [Release Checklist](#release-checklist)
+  * [Template](#template-1)
+
 ## General Information
 ### Versioning
 * OpenHornet uses [Semantic Versioning 2.0.0](https://semver.org/), i.e. `v1.3.4`
