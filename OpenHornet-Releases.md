@@ -28,7 +28,6 @@ This page documents the OpenHornet release process.
 ## General Information
 ### Versioning
 * OpenHornet uses [Semantic Versioning 2.0.0](https://semver.org/), i.e. `v1.3.4`
-* Beta releases shall be suffixed to the version, i.e. `v1.0.0-beta.3`
 
 ## BetaX Lifecycle (Post-Beta1)
 ### BetaX Planning Phase
