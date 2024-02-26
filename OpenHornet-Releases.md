@@ -150,13 +150,16 @@ v1.0.0-beta.1: OpenHornet Takes Flight! (2025-03-22) <-- Insert into title field
 ## Compiling the Release
 - [ ] Verify all changed drawings, MCAD and ECAD manufacturing files are in the `release` folder of the branch.
 - [ ] Set version milestone on Fusion models in Fusion repository, named same as release version.
-- [ ] Verify README.MD is updated in the `release` folder and all URLs are updated as appropriate.
+- [ ] Verify README.MD is updated in the `release` folder and all URLs are updated as appropriate. (To include listing all ultimate supporters.)
 - [ ] Verify CHANGELOG.MD is updated in the `release` folder.
 - [ ] Verify LICENSE.MD is updated in the `release` folder.
 - [ ] Convert README.MD, CHANGELOG.MD, and LICENSE.MD to PDF and add to `release` folder.
+- [ ] Create PR summarizing changes for release.
 - [ ] Merge branch to Master branch.
+- [ ] Delete development (i.e. v0.2.0) branch.
 - [ ] Manually create Release Package ZIP file to attach to the release.
-- [ ] Generate Release from Master branch, using release note template on this page, and attaching the release ZIP.
+- [ ] Generate Tag by going to `GitHub Desktop>History Tab>Right-click on PR commit to master>Create Tag>Name Tag v<version number>`
+- [ ] Generate Release from Tag, using release note template on this page, and attaching the release ZIP.
 
 ## Post-Release Actions
 - [ ] Generate article on website for new release with appropriate details.
