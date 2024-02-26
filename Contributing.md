@@ -3,25 +3,32 @@
 1. **Fork the OH repo**
     1. Click on the `Fork` button in the top right corner of the project's GitHub page.
         - This creates a fork of the repository under your github account you can modify at will.
+
 2. **Clone the OH repo**
     - The first time, you will need to install the github desktop app, open it and login with your GitHub account info. (If you know how to use CLI GIT, this guide is probably too basic for you.) 
     1. Open the GitHub Desktop App. Click `File` > `Clone Repository`.
     1. Click on the OpenHornet fork under your account, and pick an empty folder for it to clone into. (Caution: its a several gigs of data.)
     1. Click `Clone`. 
         - Now you have a copy of the OpenHornet Project Dev Files on your PC.
+
 3. **Select the base branch**
     1. Click on `Current branch` at the top, select the `develop` branch.
+
 4. **Create a branch**
     1. Click on `Current branch` at the top, click `New Branch`, and create a branch. 
         - Make sure it's descriptive and follows the guidelines below.
+
 5. **Make the change**
     - Navigate to the folder you cloned OH to, then make the change(s) you want to contribute back to OpenHornet.
+
 6. **Commit the change**
     1. After completing your desired change, go back to GitHub desktop app and complete the commit title and descriptions fields. 
         - Title should be brief, description should be verbose. Commit frequently, so you have lots of points to roll back to if something doesn't work out.
+
 7. **Push the change**
     1. Click the button that displays ```Publish branch``` to sync changes to GitHub. 
         - Now you have the same copy of this branch on your computer as well as on GitHub.
+
 8. **Submit a Pull Request**
     - This is where you really document the nitty gritty of what you did and why you did it. A Pull Request notifies the project maintainers that you have some work that they should review and eventually add to the project.
     1. Go to the main page of your fork on GitHub and click on the highlighted PR message with a green button displaying ```Compare & pull request```.
