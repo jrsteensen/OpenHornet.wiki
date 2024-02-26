@@ -104,6 +104,10 @@ v1.0.0-beta.1: OpenHornet Takes Flight! (2025-03-22) <-- Insert into title field
 
 > Description of release in plain english.
 
+> [!NOTE]
+> A sample critical note.
+
+**Shoutout to our Ultimate Supporters: <list of Ultimate Supporters>**
 ## Upgrade Steps
 * [ACTION REQUIRED]
 * 
