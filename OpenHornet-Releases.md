@@ -150,8 +150,6 @@ v1.0.0-beta.1: OpenHornet Takes Flight! (2025-03-22) <-- Insert into title field
 - [ ] Verify CHANGELOG.MD is updated in the `release` folder.
 - [ ] Verify LICENSE.MD is updated in the `release` folder.
 - [ ] Convert README.MD, CHANGELOG.MD, and LICENSE.MD to PDF and add to `release` folder.
-- [ ] Generate 3D PDF from top level Fusion Model
-- [ ] Add 3D PDF to `release` folder.
 - [ ] Merge branch to Master branch.
 - [ ] Manually create Release Package ZIP file to attach to the release.
 - [ ] Generate Release from Master branch, using release note template on this page, and attaching the release ZIP.
