@@ -88,3 +88,16 @@ Commits shall be pushed to remote (the OH GitHub Repo) at least daily on any day
 * The commit message body should reference other issues and pull requests at the end.
     Closes: #123
     See also: #456, #789
+
+## Flow Charts & Processes
+### MCAD Revision Process
+#### Perquisites
+* Completed OH Contributor Application on file.
+* Granted write access to OH F360 Repo by project maintainers.
+
+#### Process
+![MCAD Revision Flowchart](https://github.com/user-attachments/assets/fd807102-139e-4d75-9bed-a38650c6a53e)
+
+## Important Links
+* [Build Package Requirements](https://github.com/jrsteensen/OpenHornet/wiki/Build-Package-Requirements)
+* [Generating F360 Manufacturing Files](https://github.com/jrsteensen/OpenHornet/wiki/HOWTO:-Generating-Fusion360-Manufacturing-Files)
