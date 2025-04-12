@@ -91,11 +91,11 @@ Commits shall be pushed to remote (the OH GitHub Repo) at least daily on any day
 
 ## Flow Charts & Processes
 ### MCAD Revision Process
-#### Perquisites
+#### MCAD Revision Prerequisites 
 * Completed OH Contributor Application on file.
 * Granted write access to OH F360 Repo by project maintainers.
 
-#### Process
+#### MCAD Revision Flowchart
 ![MCAD Revision Flowchart](https://github.com/user-attachments/assets/fd807102-139e-4d75-9bed-a38650c6a53e)
 
 ## Important Links
