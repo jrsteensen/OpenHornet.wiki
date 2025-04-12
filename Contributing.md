@@ -96,7 +96,12 @@ Commits shall be pushed to remote (the OH GitHub Repo) at least daily on any day
 * Granted write access to OH F360 Repo by project maintainers.
 
 #### MCAD Revision Flowchart
+<details>
+ <summary> Click me to view flow chart </summary>
+
 ![MCAD Revision Flowchart](https://github.com/user-attachments/assets/fd807102-139e-4d75-9bed-a38650c6a53e)
+
+</details>
 
 ## Important Links
 * [Build Package Requirements](https://github.com/jrsteensen/OpenHornet/wiki/Build-Package-Requirements)
