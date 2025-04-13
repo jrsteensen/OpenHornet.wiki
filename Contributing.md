@@ -99,10 +99,24 @@ Commits shall be pushed to remote (the OH GitHub Repo) at least daily on any day
 <details>
  <summary> Click me to view flow chart </summary>
 
-![MCAD Revision Flowchart](https://github.com/user-attachments/assets/5111e7e1-b029-4bfe-976b-930504376de2)
+![MCAD Revision Workflow](https://github.com/user-attachments/assets/98a4a54f-1ed8-46b6-b03a-2ed9a5bd5370)
+
+</details>
+
+### ECAD Revision Process
+#### ECAD Revision Prerequisites 
+* Completed OH Contributor Application on file.
+* Use and update existing KiCAD libraries as required.
+
+#### ECAD Revision Flowchart
+<details>
+ <summary> Click me to view flow chart </summary>
+
+![ECAD Revision Workflow](https://github.com/user-attachments/assets/d74f63d8-6eee-4328-be7b-78db1f2bfeac)
 
 </details>
 
 ## Important Links
 * [Build Package Requirements](https://github.com/jrsteensen/OpenHornet/wiki/Build-Package-Requirements)
 * [Generating F360 Manufacturing Files](https://github.com/jrsteensen/OpenHornet/wiki/HOWTO:-Generating-Fusion360-Manufacturing-Files)
+* [Generating JLCPCB Release Package](https://github.com/jrsteensen/OpenHornet/tree/master/ECAD#step-three--add-kicad-jlcpcb-tools-plugin-optional)
