@@ -1,12 +1,12 @@
 # Color List
-| FS-595 Color Number | FS-595 Color Name   | Gloss           | Nearest RAL* | RGB           | Hex     | Where Used                       |
-|---------------------|---------------------|-----------------|--------------|---------------|---------|----------------------------------|
-| FS37875             | Insignia White      | Lusterless/Flat | 9010         | 228, 230, 216 | #E4E6D8 | Legends, Knob Indicas            |
-| FS37038             | Black               | Lusterless/Flat | 7021         | 57, 58, 58    | #393A3A | All black surfaces               |
-| FS36231             | Dull Gull Grey      | Lusterless/Flat | 7046         | 126, 131, 133 | #7E8385 | Cockpit Consoles, Knobs, Buttons |
-| FS31136             | Insignia Red        | Lusterless/Flat |              | 143, 64, 62   | #8F403E | JETT Knob Pushbutton             |
-| FS33538             | Orange Yellow       | Lusterless/Flat |              | 239, 161, 27  | #EFA11B | Warning Stripes                  |
-| FS36373             | Light Gray          | Lusterless/Flat |              | 156, 162, 162 | #9CA2A2 | Sky of SARI Sphereoid            |
+| FS-595 Color Number | FS-595 Color Name   | Gloss           | Nearest RAL | RGB           | Hex     | Where Used                       |
+|---------------------|---------------------|-----------------|-------------|---------------|---------|----------------------------------|
+| FS37875             | Insignia White      | Lusterless/Flat | 9010        | 228, 230, 216 | #E4E6D8 | Legends, Knob Indicas            |
+| FS37038             | Black               | Lusterless/Flat | 7021        | 57, 58, 58    | #393A3A | All black surfaces               |
+| FS36231             | Dull Gull Grey      | Lusterless/Flat | 7046        | 126, 131, 133 | #7E8385 | Cockpit Consoles, Knobs, Buttons |
+| FS31136             | Insignia Red        | Lusterless/Flat |             | 143, 64, 62   | #8F403E | JETT Knob Pushbutton             |
+| FS33538             | Orange Yellow       | Lusterless/Flat |             | 239, 161, 27  | #EFA11B | Warning Stripes                  |
+| FS36373             | Light Gray          | Lusterless/Flat |             | 156, 162, 162 | #9CA2A2 | Sky of SARI Sphereoid            |
 
 * Use filler primer on printed parts prior to painting.
 * Topcoat can be Testors, Tamiya, LifeColor or similar.
