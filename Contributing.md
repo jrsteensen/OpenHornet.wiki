@@ -92,8 +92,8 @@ Commits shall be pushed to remote (the OH GitHub Repo) at least daily on any day
 ## Flow Charts & Processes
 ### MCAD Revision Process
 #### MCAD Revision Prerequisites 
-* Completed OH Contributor Application on file.
-* Granted write access to OH F360 Repo by project maintainers.
+* Completed OH Contributor Application on file: https://openhornet.com/contributor-application/
+* Granted write access to OH F360 Repo by project maintainers. (Request from Noctum on Discord)
 
 #### MCAD Revision Flowchart
 <details>
@@ -105,7 +105,7 @@ Commits shall be pushed to remote (the OH GitHub Repo) at least daily on any day
 
 ### ECAD Revision Process
 #### ECAD Revision Prerequisites 
-* Completed OH Contributor Application on file.
+* Completed OH Contributor Application on file: https://openhornet.com/contributor-application/
 * Use and update existing KiCAD libraries as required.
 
 #### ECAD Revision Flowchart
