@@ -4,7 +4,7 @@
 
 Important Pages
 1. [Design Requirements](https://github.com/jrsteensen/OpenHornet/wiki/Design-Requirements)
-1. [Contributing Requirements](https://github.com/jrsteensen/OpenHornet/blob/master/CONTRIBUTING.md)
+1. [How to Contribute to OpenHornet](https://github.com/jrsteensen/OpenHornet/wiki/Contributing)
 
 
 
