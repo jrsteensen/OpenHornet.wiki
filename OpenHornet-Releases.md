@@ -153,9 +153,8 @@ A thunderous round of applause for our Ultimate Supporters, whose unwavering sup
 - [ ] Verify all changed drawings, MCAD and ECAD manufacturing files are in the `release` folder of the branch.
 - [ ] Set version milestone on Fusion models in Fusion repository, named same as release version.
 - [ ] Verify README.MD is updated in the `release` folder and all URLs are updated as appropriate. (To include listing all ultimate supporters.)
-- [ ] Verify CHANGELOG.MD is updated in the `release` folder.
 - [ ] Verify LICENSE.MD is updated in the `release` folder.
-- [ ] Convert README.MD, CHANGELOG.MD, and LICENSE.MD to PDF and add to `release` folder.
+- [ ] Convert README.MD, and LICENSE.MD to PDF and add to `release` folder.
 - [ ] Create PR summarizing changes for release.
 - [ ] Merge branch to Master branch.
 - [ ] Delete development (i.e. v0.2.0) branch.
