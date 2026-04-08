@@ -6,7 +6,7 @@
 A contribution is where a contributor or a small team of contributors picks an issue from GitHub, ensures requirements are defined fully (working with Noctum or domain lead), works through the steps listed in the appropriate process below, and results in an approved and merged PR to the `master` branch. If a contributor wants to deviate from the requirements, please talk to Noctum to ensure it is acceptable within the limits of OpenHornet.
 
 ### Where can I find issues?
-[The OpenHornet Hardware Project Board is located here.](https://github.com/users/jrsteensen/projects/10) The first 10 or so issues in each domain's TODO column are prioritized, but new contributors should be able to grab a issue labelled `good first issue` as a good starting place. The labels tell you what they mean if you hover your mouse over them. Try to prioritize `bug/obsolescence` labeled issues over `enhancement` issues.
+[The OpenHornet Hardware Project Board is located here.](https://github.com/users/jrsteensen/projects/10) The first 10 or so issues in each domain's TODO column are prioritized, but new contributors should be able to grab a issue labelled `good first issue` as a good starting place. The labels tell you what they mean if you hover your mouse over them. Prioritize `bug/obsolescence` labeled issues over `enhancement` issues.
 
 You can alternatively [look at the Issues page](https://github.com/jrsteensen/OpenHornet/issues) for the raw, unprioritized list of OpenHornet Hardware Issues.
 
