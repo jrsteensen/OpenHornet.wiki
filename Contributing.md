@@ -67,7 +67,6 @@ Contributors shall **not commit directly to `master`** unless they are explicitl
 All non-administrative work should be done on a **short-lived branch** created from the current tip of `master`.
 
 Branches should be:
-
 - focused on a single change or tightly related set of changes
 - kept as small as practical
 - merged back promptly once reviewed
@@ -80,7 +79,6 @@ Unlike the previous model, there is **no permanent `develop` branch**.
 Feature branches are used for new capabilities, new parts, new assemblies, new documentation sections tied to new work, or other additive changes.
 
 Examples:
-
 - `feat/ejection-seat-9-0`
 - `feat/ufcd-backlight-rework`
 
@@ -89,7 +87,6 @@ Examples:
 Fix branches are used to correct identified problems in hardware, documentation, software, manufacturing files, or supporting materials.
 
 Examples:
-
 - `fix/obsolete-potentiometer`
 - `fix/mip-panel-hole-alignment`
 
@@ -98,7 +95,6 @@ Examples:
 Documentation branches are used when the work is documentation-only and is not naturally bundled with another change.
 
 Examples:
-
 - `docs/system-interconnect`
 - `docs/contributing-guide-update`
 
@@ -107,7 +103,6 @@ Examples:
 Chore branches are used for cleanup, refactoring, file organization, naming consistency, standards alignment, or maintenance work that is not a feature and not a bugfix.
 
 Examples:
-
 - `chore/hardware-optimization`
 - `chore/normalize-file-names`
 
@@ -115,12 +110,9 @@ Examples:
 
 Branch names should be descriptive and concise. Use lowercase letters, numbers, and hyphens.
 
-Preferred format:
-
-`type/short-description`
+Preferred format: `type/short-description`
 
 Examples:
-
 - `feat/right-console-panel-update`
 - `fix/standby-altimeter-clearance`
 - `docs/jlcpcb-package-guide`
@@ -144,7 +136,6 @@ A pull request should represent a change that is small enough to review effectiv
 Because trunk-based development relies on frequent integration, contributors should keep their branch current with `master` throughout development.
 
 This can be done by regularly:
-
 - rebasing onto `master`, or
 - merging `master` into the branch
 
@@ -155,7 +146,6 @@ The goal is to reduce merge conflicts, surface dependency issues early, and avoi
 ## Merge Expectations
 
 Before a branch is merged:
-
 - the work should be reviewed
 - related discussion should be resolved
 - required checks should pass, if checks are configured
@@ -191,14 +181,24 @@ The expectation is simple:
 
 ## Commits
 
-### Commit Frequencies
-Commits shall be pushed to remote (the OH GitHub Repo) at least daily on any day work has taken place, but preferably pushed as each commit is made, real-time. This policy will help eliminate overlap and conflicting dependencies.
+### Commit Frequency
+Commits should be made in **small, focused increments** and pushed to the remote repository regularly while work is in progress.
+
+Contributors should push commits on any day work has taken place, and preferably push as work progresses rather than waiting until the end of the day.
+
+Frequent pushes help:
+- reduce duplicated effort
+- surface conflicts earlier
+- make review easier
+- reduce the risk of lost work
+
+Large, long-running sets of unpushed local commits should be avoided whenever practical.
 
 ### Commit Messages
 * The commit subject should be capitalized.
-* The commit subject should be no more than 50 characters in length (with wiggle room up to 72 characters in length as a hard max.) 
-* The commit subject should not contain punctuation at the end of it.
-* The commit subject should use the imperative mood (i.e. "Clean your room", "Close the door", etc.)
+* The commit subject should be no more than 50 characters in length, with limited flexibility up to 72 characters as a hard maximum.
+* The commit subject should not contain punctuation at the end.
+* The commit subject should use the imperative mood (for example, "Refactor subsystem X" or "Update getting started documentation").
 * A properly formed Git commit subject line should always be able to complete the following sentence:
   * If applied, this commit will **your subject line here**
   * For example:
@@ -208,10 +208,10 @@ Commits shall be pushed to remote (the OH GitHub Repo) at least daily on any day
     * If applied, this commit will *Release version 1.0.0*
     * If applied, this commit will *Merge pull request #123 from user/branch*
 * The commit message body should use proper capitalization and punctuation.
-* The commit message body should be detailed enough that the reader can understand the changes made.
-* The commit message body should reference other issues and pull requests at the end.
-    Closes: #123
-    See also: #456, #789
+* The commit message body should be detailed enough that the reader can understand the changes made and why they were made.
+* The commit message body should reference related issues and pull requests at the end when applicable. Example:
+  > Closes: #123  
+  > See also: #456, #789
 
 ## Flow Charts & Processes
 ### MCAD Revision Process
