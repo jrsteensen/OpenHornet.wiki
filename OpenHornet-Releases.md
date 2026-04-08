@@ -62,11 +62,7 @@ This page documents the OpenHornet release process.
 1. Verify all changed drawings, MCAD and ECAD manufacturing files are in the `release` folder of the branch.
 1. Set version milestone on Fusion models in Fusion repository, named same as release version.
 1. Verify README.MD is updated in the `release` folder and all URLs are updated as appropriate.
-1. Verify CHANGELOG.MD is updated in the `release` folder.
 1. Verify LICENSE.MD is updated in the `release` folder.
-1. Convert README.MD, CHANGELOG.MD, and LICENSE.MD to PDF and add to `release` folder.
-1. Generate 3D PDF from top level Fusion Model
-1. Add 3D PDF to `release` folder.
 1. Merge branch to Master branch.
 1. Manually create Release Package ZIP file to attach to the release.
 1. Generate Release from Master branch, using release note template on this page, and attaching the release ZIP.
