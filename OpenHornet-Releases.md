@@ -53,7 +53,7 @@ This page documents the OpenHornet release process.
 1. Release the Release Candidate (Bx Release)
 
 ## Basic Release Workflow
-* All references to branch are the working new milestone branch (i.e. v1.0.0-beta.2)
+* All references to branch are the working new milestone branch (i.e. v0.3.0)
 ### Initial Preparation
 1. Generate an issue named `<VERSION> Release Checklist`.
 1. Copy the release checklist template from this page into the issue, and begin filling it out.
@@ -99,43 +99,46 @@ This page documents the OpenHornet release process.
 ### Template
 * Copy and paste this into the notes, and generate the automatic changelog.
 ```
-v1.0.0-beta.1: OpenHornet Takes Flight! (2025-03-22) <-- Insert into title field and update as necessary.
+![open_hornet_horizontal_final_hi_res](https://github.com/jrsteensen/OpenHornet/assets/2449496/b0b871df-95fa-4c9b-8c4d-14eccccc81a4)
 
-> Description of release in plain english.
+# <Release title here>
+This is a release of the OpenHornet Hardware Build Package. The OpenHornet Hardware Build Package contains instructions to fabricate and assembly all physical components of the simulator, including (but not limited to) structures, panels, PCBs, and cables. Software releases can be found [here in its own repository](https://github.com/jrsteensen/OpenHornet-Software).
 
-> [!NOTE]
-> A sample critical note.
+<Summary of release changes here>
 
-**Shoutout to our Ultimate Supporters: <list of Ultimate Supporters>**
-## Upgrade Steps
-* [ACTION REQUIRED]
-* 
+## Important Notices for Co-Pilots:
+> [!CAUTION]
+><details>
+> <summary> Known Significant Issues</summary>
+>
+> 1. **<Significant Issue 1>**
+>    <Issue details here>
+>
+> 2. **<Significant Issue 2>**
+>    <Issue details here>
+> </details>
 
-## Breaking Changes
-* 
-* 
+### Our Squadron Leaders:
+A thunderous round of applause for our Ultimate Supporters, whose unwavering support propels OpenHornet beyond the stratosphere:
+- **<List Ultimate Supporters at time of release here>**
 
-## New Features
-* 
-* 
+## What's Changed <Sort automatically generated changelog notes into here>
+### Features
+* <New feature related changelog PRs here>
 
-## Bug Fixes
-* 
-* 
+### Ongoing Development
+* <Ongoing development related changelog PRs here>
 
-## System Optimizations
-* 
-* 
+### Fixes
+* <Bug/Obsolescene related changelog PRs here>
 
-## Other Changes
-* 
-* 
+### User Mods
+* <User mod related changelog PRs here>
 
 ## New Contributors
-*
-*
+* <List new contributors this release here>
 
-**Full Changelog**: <link to full changelog>
+**Full Changelog**: <Link to full changelog>
 ```
 
 ## Release Checklist 
