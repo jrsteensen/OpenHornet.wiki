@@ -38,15 +38,15 @@ While a disciplined approach to contributions is required for OpenHornet to main
 
 ## Required Software
 ### General
-* GitHub For Windows
+* [GitHub Desktop](https://desktop.github.com/download/)
 
 ### MCAD
-* Fusion 360 (F360)
-* SVG Plugin for F360 <-- name actual plugin
+* [Fusion 360 (F360)](https://www.autodesk.com/products/fusion-360/personal)
+* [Shaper Utilities](https://apps.autodesk.com/FUSION/en/Detail/Index?id=3662665235866169729&appLang=en&os=Win64)
 
 ### ECAD
-* KiCAD vX.X.X
-* kicad plugin for JLCPCB <-- name actual plugin
+* [KiCAD v9.0.3](https://www.kicad.org/download/)
+* KiCAD JLCPCB tools (`com.github.bouni.kicad-jlcpcb-tools`)
 
 ## GitHub Operations and Standards
 ### How to create a Pull Request
