@@ -15,10 +15,8 @@ You can alternatively [look at the Issues page](https://github.com/jrsteensen/Op
 #### MCAD Revision Prerequisites 
 * Completed OH Contributor Application on file: https://openhornet.com/contributor-application/
 * Granted write access to OH F360 Repo by project maintainers. (Request from Noctum on Discord)
-
-#### MCAD Revision Flowchart
 <details>
- <summary> Click me to view flow chart </summary>
+ <summary> Click me to view MCAD process flow chart </summary>
 
 ![MCAD Revision Workflow](https://github.com/user-attachments/assets/98a4a54f-1ed8-46b6-b03a-2ed9a5bd5370)
 
@@ -28,10 +26,8 @@ You can alternatively [look at the Issues page](https://github.com/jrsteensen/Op
 #### ECAD Revision Prerequisites 
 * Completed OH Contributor Application on file: https://openhornet.com/contributor-application/
 * Use and update existing KiCAD libraries as required.
-
-#### ECAD Revision Flowchart
 <details>
- <summary> Click me to view flow chart </summary>
+ <summary> Click me to view ECAD process flow chart </summary>
 
 ![ECAD Revision Workflow](https://github.com/user-attachments/assets/d74f63d8-6eee-4328-be7b-78db1f2bfeac)
 
