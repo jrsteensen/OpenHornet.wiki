@@ -46,7 +46,7 @@ While a disciplined approach to contributions is required for OpenHornet to main
 
 ### ECAD
 * [KiCAD v9.0.3](https://www.kicad.org/download/)
-* KiCAD JLCPCB tools (`com.github.bouni.kicad-jlcpcb-tools`)
+* KiCAD JLCPCB tools (`com.github.bouni.kicad-jlcpcb-tools`) (Install via KiCAD Plugin Manager)
 
 ## GitHub Operations and Standards
 ### How to create a Pull Request
