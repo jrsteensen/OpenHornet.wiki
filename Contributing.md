@@ -39,31 +39,155 @@
 * That's easy! Just make another commit against the same branch the PR is against and it will apply it to the PR. (Try not to open a new PR unless explicitly instructed to by repository maintainers.)
 
 # Repository Structure
-    master
-    └── develop
-        ├── feature-Ejection-Seat-9.0
-        ├── bugfix-obsolete-potentiometer
-        ├── docs-system-interconnect
-        └── maint-hardware-optimization
+
+In a trunk-based workflow, the repository has **one primary long-lived branch** that represents the current integration point for the project. All contributors branch from it, keep their work small and focused, and merge back into it through pull requests as quickly as practical.
+
+For OpenHornet, the trunk should be the `master` branch unless the project administrators later choose to rename it to `main`.
+
+```text
+master
+├── feat/ejection-seat-9-0
+├── fix/obsolete-potentiometer
+├── docs/system-interconnect
+└── chore/hardware-optimization
+```
 
 ## Branches
-### Master branch 
-The Master branch is the current stable release. The only time things will be committed to this branch is upon a release by project administrators. (As a contributor, do not commit to Master. Ever.)
 
-### Develop branch
-The develop branch is a permanent branch that holds changes made by developers before they're ready to go to production. It parallels the trunk and is never removed. This branch is merged to master immediately prior to release.
+### Trunk branch (`master`)
 
-#### Feature branch
-Feature branches are descriptively named branches which are stand-alone new features and will not/can not affect dependencies. They shall PR into the develop branch.
+The `master` branch is the **single long-lived branch** for the repository.
 
-#### Bugfix branch
-Bugfix branches resolve identified issues with an OH component. They may affect dependencies. They shall PR into the develop branch.
+It serves as the shared integration branch for all ongoing work and should always remain in a healthy, reviewable state. All contribution branches are created from `master` and shall open pull requests back into `master`.
 
-#### Docs branch
-Documentation branches create or update project documentation, and should not affect any hardware component. Doc updates should be included directly with a feature or bugfix update, and a docs branch should only be created if that situation does not apply. They shall PR into the develop branch.
+Contributors shall **not commit directly to `master`** unless they are explicitly authorized project maintainers performing approved administrative work.
 
-#### Maint branch
-Maintenance branches are for cleanup, quality-of-life updates, and other issues not rising to the level of a bug. They shall PR into the develop branch.
+### Short-lived contribution branches
+
+All non-administrative work should be done on a **short-lived branch** created from the current tip of `master`.
+
+Branches should be:
+
+- focused on a single change or tightly related set of changes
+- kept as small as practical
+- merged back promptly once reviewed
+- deleted after merge
+
+Unlike the previous model, there is **no permanent `develop` branch**.
+
+#### Feature branches
+
+Feature branches are used for new capabilities, new parts, new assemblies, new documentation sections tied to new work, or other additive changes.
+
+Examples:
+
+- `feat/ejection-seat-9-0`
+- `feat/ufcd-backlight-rework`
+
+#### Fix branches
+
+Fix branches are used to correct identified problems in hardware, documentation, software, manufacturing files, or supporting materials.
+
+Examples:
+
+- `fix/obsolete-potentiometer`
+- `fix/mip-panel-hole-alignment`
+
+#### Docs branches
+
+Documentation branches are used when the work is documentation-only and is not naturally bundled with another change.
+
+Examples:
+
+- `docs/system-interconnect`
+- `docs/contributing-guide-update`
+
+#### Chore branches
+
+Chore branches are used for cleanup, refactoring, file organization, naming consistency, standards alignment, or maintenance work that is not a feature and not a bugfix.
+
+Examples:
+
+- `chore/hardware-optimization`
+- `chore/normalize-file-names`
+
+## Branch Naming
+
+Branch names should be descriptive and concise. Use lowercase letters, numbers, and hyphens.
+
+Preferred format:
+
+`type/short-description`
+
+Examples:
+
+- `feat/right-console-panel-update`
+- `fix/standby-altimeter-clearance`
+- `docs/jlcpcb-package-guide`
+- `chore/f360-file-cleanup`
+
+Avoid vague names such as:
+
+- `johns-branch`
+- `stuff`
+- `new-update`
+- `test`
+
+## Pull Request Target
+
+All pull requests shall target `master`.
+
+A pull request should represent a change that is small enough to review effectively and complete enough to merge safely. If a change grows too large, split it into multiple pull requests whenever practical.
+
+## Keeping Branches Current
+
+Because trunk-based development relies on frequent integration, contributors should keep their branch current with `master` throughout development.
+
+This can be done by regularly:
+
+- rebasing onto `master`, or
+- merging `master` into the branch
+
+If you are not comfortable with rebasing, use a normal merge from `master` into your branch.
+
+The goal is to reduce merge conflicts, surface dependency issues early, and avoid long-lived branch drift.
+
+## Merge Expectations
+
+Before a branch is merged:
+
+- the work should be reviewed
+- related discussion should be resolved
+- required checks should pass, if checks are configured
+- the contributor should ensure the branch is up to date with `master`
+- the PR description should clearly explain what changed and why
+
+Once merged, the source branch should be deleted.
+
+## Releases
+
+In this model, releases are cut **from `master`**, because `master` is the trunk and the authoritative integration branch.
+
+Project administrators may create temporary release tags or release branches if needed for packaging, validation, or rollback purposes, but those are administrative release tools - not normal contributor workflow branches.
+
+## Why OpenHornet Uses This Strategy
+
+A trunk-based workflow helps OpenHornet:
+
+- integrate work more often
+- reduce divergence between contributors
+- catch dependency and fitment conflicts earlier
+- simplify the contribution model for new contributors
+- avoid large, stale, hard-to-review branches
+
+The expectation is simple:
+
+1. Branch from `master`
+2. Make a focused change
+3. Commit and push frequently
+4. Open a pull request into `master`
+5. Address review feedback on the same branch
+6. Merge and delete the branch
 
 ## Commits
 
