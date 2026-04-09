@@ -2,7 +2,7 @@
 
 (GENERATE & INSERT TOC WHEN DONE)
 
-## I've found a problem or something works but I want to make something easier, function better, or add new functionality!
+## I've found a problem or something works but I have an idea to make something easier, function better, or add new functionality!
 ### How to report an issue: (I found something wrong or I have a better way to accomplish something!)
 **TBD** (Add note that F3D files can be added to ZIP and the ZIP uploaded.)
 
