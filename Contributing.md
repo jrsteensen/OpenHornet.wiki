@@ -10,6 +10,12 @@ A contribution is where a contributor or a small team of contributors picks an i
 
 You can alternatively [look at the Issues page](https://github.com/jrsteensen/OpenHornet/issues) for the raw, unprioritized list of OpenHornet Hardware Issues.
 
+### How to report an issue: (I found something wrong or I have a better way to accomplish something!)
+**TBD**
+
+### What does a good issue look like?
+**TBD** (Include common pitfalls like using non-standard parts and it not working, to ensure we get apples to baseline issue reports.)
+
 ### What is the commitment level required?
 While a disciplined approach to contributions is required for OpenHornet to maintain our high quality of this project, we recognize that individuals are contributing on their own time and of their own free will. Spend as much time or as little time as you want. Every contribution is appreciated. We have had contributions from students and individuals with little to no experience, to design professionals from almost every industry in the world. 
 
