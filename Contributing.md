@@ -22,6 +22,7 @@ While a disciplined approach to contributions is required for OpenHornet to main
  <summary> Click me to view MCAD process flow chart </summary>
 
 ![MCAD Revision Workflow](https://github.com/user-attachments/assets/98a4a54f-1ed8-46b6-b03a-2ed9a5bd5370)
+![MCAD Process Flow Chart](https://github.com/user-attachments/assets/f537d6ec-cd48-4efd-b5d5-647f29cd0288)
 
 </details>
 
