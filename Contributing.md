@@ -1,4 +1,4 @@
-# Contributing to the OpenHornet Repository
+# Contributing to OpenHornet
 
 (GENERATE & INSERT TOC WHEN DONE)
 
