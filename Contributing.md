@@ -11,7 +11,7 @@ A contribution is where a contributor or a small team of contributors picks an i
 You can alternatively [look at the Issues page](https://github.com/jrsteensen/OpenHornet/issues) for the raw, unprioritized list of OpenHornet Hardware Issues.
 
 ### How to report an issue: (I found something wrong or I have a better way to accomplish something!)
-**TBD**
+**TBD** (Add note that F3D files can be added to ZIP and the ZIP uploaded.)
 
 ### What does a good issue look like?
 **TBD** (Include common pitfalls like using non-standard parts and it not working, to ensure we get apples to baseline issue reports.)
