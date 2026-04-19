@@ -3,11 +3,34 @@
 (GENERATE & INSERT TOC WHEN DONE)
 
 ## I've found a problem or something works but I have an idea to make something easier, function better, or add new functionality!
+Thank you for willing to report what you've found! While you can discuss about your problem on Discord, to be able to include it to the project, we require you to make an [issue](https://github.com/jrsteensen/OpenHornet/issues) about it. Don't feel afraid to report it, the procedure may be a bit intimidating but it doesn't take that much time and that is the best way for the community to track and reply fully to your problem. 
+
+However, for your problem to be considered as a problem, your problem must be related to a part build up to the specifications. If you have any deviations related to your problem, your must say it in the issue. Many users make modifications to the specifications and non-standard parts are not maintained by Open Hornet the community. If your part deviates too much from the specifications, then an issue cannot be created unless you can prove that it is related to the baseline build. 
+
 ### How to report an issue: (I found something wrong or I have a better way to accomplish something!)
-**TBD** (Add note that F3D files can be added to ZIP and the ZIP uploaded.)
+First you will need a GitHub account, if you do not have one already. Then, on the "issue" page, you can use the "New Issue" green button. A new window will open asking you about what your issue is about select your case, and fill the form that appears. It is that simple.
+Again, do not be too afraid about writing something wrong on that form. If you, or someone else, realize that what has been reported is not correct, the issue can be edited afterward. If you don't know about one of the element in the form, just say it and move to the next entry, or ask on Discord. 
+
+The most important part is that we have an issue about your problem and that the problem is clearly explained. People will most likely interact on your issue, asking you questions about it, especially if it's not clear what your problem is. Don't feel afraid to interact with people on the issue. We're all nice people that are just trying to understand what your problem is.
 
 ### What does a good issue look like?
-**TBD** (Include common pitfalls like using non-standard parts and it not working, to ensure we get apples to baseline issue reports.)
+A good issue contains:
+- A clear description of the problem: do not assume we understand what you are talking about and be specific
+- You have checked what part is the problem and you can provide the COTS or OH Part Number. You can get that from either the related assembly pdf or directly from the fusion model. If unsure ask on Discord, an issue where we cannot identify what part is the problem is not helpful
+- Screenshots showing precisely what you need. Do not hesitate to take screenshots and circle your problem
+- Provide a solution to the problem, if you can think about one
+- Provide any file that could be useful (e.g., you can attach Fusion files by ziping them)
+- You checked that another issue is not about that subject yet
+
+You must avoid: 
+- Reporting a problem related to a modication you made (especially for the ECAD part)
+- Not reporting a change to the baseline: while the deviation might feel trivial for you, we are the one who must decide that
+- Reporting a problem on a mod: the mods are not part of the baseline and thus not managed by the contributors. Please contact the person who made the mod
+- Just saying "it doesn't work": while it's okay to not be sure how to report something your issue must be a minimum specific for us to be able to help
+
+If you want a few examples of good issues, you can have a look at:
+- [1204](https://github.com/jrsteensen/OpenHornet/issues/1204): problem related to an unavailable part. Clear description of the problem and suggest a replacement.
+- [1191](https://github.com/jrsteensen/OpenHornet/issues/1191): issue with the 3D model. The area concerned is clearly highlighted
 
 ## I want to fix issues and contribute to the OpenHornet baseline!
 ### What is a contribution to OpenHornet?
