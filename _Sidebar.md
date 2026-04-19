@@ -6,6 +6,8 @@
 - Project Templates
     - TBD
 - [Contributing](Contributing)
+    - Report problems
+    - Resolve problems
 - [Release Lifecycle & Preparation](https://github.com/jrsteensen/OpenHornet/wiki/OpenHornet-Releases)
 
 ### Electronics
