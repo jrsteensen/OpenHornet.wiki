@@ -1,129 +1,374 @@
 # Contributing to OpenHornet
 
-(GENERATE & INSERT TOC WHEN DONE)
+Thank you for helping improve OpenHornet. This guide explains how to report problems, propose improvements, select work, and contribute changes to the OpenHornet baseline.
 
-## I've found a problem or something works but I have an idea to make something easier, function better, or add new functionality!
-Thank you for willing to report what you've found! While you can discuss about your problem on Discord, to be able to include it to the project, we require you to make an [issue](https://github.com/jrsteensen/OpenHornet/issues) about it. Don't feel afraid to report it, the procedure may be a bit intimidating but it doesn't take that much time and that is the best way for the community to track and reply fully to your problem. 
+## Table of Contents
 
-However, for your problem to be considered as a problem, your problem must be related to a part build up to the specifications. If you have any deviations related to your problem, your must say it in the issue. Many users make modifications to the specifications and non-standard parts are not maintained by Open Hornet the community. If your part deviates too much from the specifications, then an issue cannot be created unless you can prove that it is related to the baseline build. 
+- [Reporting Problems and Proposing Changes](#reporting-problems-and-proposing-changes)
+  - [Choose the Correct Issue Type](#choose-the-correct-issue-type)
+  - [Baseline Builds and Modifications](#baseline-builds-and-modifications)
+  - [How to Report an Issue](#how-to-report-an-issue)
+  - [What a Good Issue Looks Like](#what-a-good-issue-looks-like)
+  - [What to Avoid](#what-to-avoid)
+  - [Examples of Good Issues](#examples-of-good-issues)
+- [Contributing to the OpenHornet Baseline](#contributing-to-the-openhornet-baseline)
+  - [What Is an OpenHornet Contribution?](#what-is-an-openhornet-contribution)
+  - [Where Can I Find Work?](#where-can-i-find-work)
+  - [What Commitment Is Required?](#what-commitment-is-required)
+- [Processes](#processes)
+  - [MCAD Revision Process](#mcad-revision-process)
+  - [ECAD Revision Process](#ecad-revision-process)
+- [Required Software](#required-software)
+  - [General](#general)
+  - [MCAD](#mcad)
+  - [ECAD](#ecad)
+- [GitHub Operations and Standards](#github-operations-and-standards)
+  - [How to Create a Pull Request](#how-to-create-a-pull-request)
+  - [Updating an Existing Pull Request](#updating-an-existing-pull-request)
+- [Repository Structure](#repository-structure)
+  - [Branches](#branches)
+  - [Branch Types](#branch-types)
+  - [Branch Naming](#branch-naming)
+  - [Pull Request Targets](#pull-request-targets)
+  - [Keeping Branches Current](#keeping-branches-current)
+- [Merge Expectations](#merge-expectations)
+  - [Releases](#releases)
+  - [Why OpenHornet Uses This Strategy](#why-openhornet-uses-this-strategy)
+- [Commit Standards](#commit-standards)
+  - [Commit Frequency](#commit-frequency)
+  - [Commit Messages](#commit-messages)
+- [Important Links](#important-links)
 
-### How to report an issue: (I found something wrong or I have a better way to accomplish something!)
-First you will need a GitHub account, if you do not have one already. Then, on the "issue" page, you can use the "New Issue" green button. A new window will open asking you about what your issue is about select your case, and fill the form that appears. It is that simple.
-Again, do not be too afraid about writing something wrong on that form. If you, or someone else, realize that what has been reported is not correct, the issue can be edited afterward. If you don't know about one of the element in the form, just say it and move to the next entry, or ask on Discord. 
+## Reporting Problems and Proposing Changes
 
-The most important part is that we have an issue about your problem and that the problem is clearly explained. People will most likely interact on your issue, asking you questions about it, especially if it's not clear what your problem is. Don't feel afraid to interact with people on the issue. We're all nice people that are just trying to understand what your problem is.
+If you find a problem, have an idea that would make something easier or function better, or want to propose new functionality, please create a [GitHub issue](https://github.com/jrsteensen/OpenHornet/issues/new/choose).
 
-### What does a good issue look like?
-A good issue contains:
-- A clear description of the problem: do not assume we understand what you are talking about and be specific
-- You have checked what part is the problem and you can provide the COTS or OH Part Number. You can get that from either the related assembly pdf or directly from the fusion model. If unsure ask on Discord, an issue where we cannot identify what part is the problem is not helpful
-- Screenshots showing precisely what you need. Do not hesitate to take screenshots and circle your problem
-- Provide a solution to the problem, if you can think about one
-- Provide any file that could be useful (e.g., you can attach Fusion files by ziping them)
-- You checked that another issue is not about that subject yet
+You are welcome to discuss the subject on Discord first, especially if you are unsure whether the behavior is expected. However, work that may affect the OpenHornet baseline must be tracked in GitHub. Discord conversations are not a substitute for an issue because they are difficult to search, organize, assign, and associate with pull requests.
 
-You must avoid: 
-- Reporting a problem related to a modication you made (especially for the ECAD part)
-- Not reporting a change to the baseline: while the deviation might feel trivial for you, we are the one who must decide that
-- Reporting a problem on a mod: the mods are not part of the baseline and thus not managed by the contributors. Please contact the person who made the mod
-- Just saying "it doesn't work": while it's okay to not be sure how to report something your issue must be a minimum specific for us to be able to help
+Do not be intimidated by the issue forms. Provide the information you know, state clearly when something is unknown, and ask for help on Discord when necessary. Issues can be edited as more information becomes available.
 
-If you want a few examples of good issues, you can have a look at:
-- [1204](https://github.com/jrsteensen/OpenHornet/issues/1204): problem related to an unavailable part. Clear description of the problem and suggest a replacement.
-- [1191](https://github.com/jrsteensen/OpenHornet/issues/1191): issue with the 3D model. The area concerned is clearly highlighted
+### Choose the Correct Issue Type
 
-## I want to fix issues and contribute to the OpenHornet baseline!
-### What is a contribution to OpenHornet?
-A contribution is where a contributor or a small team of contributors picks an issue from GitHub, ensures requirements are defined fully (working with Noctum or domain lead), works through the steps listed in the appropriate process below, and results in an approved and merged PR to the `master` branch. If a contributor wants to deviate from the requirements, please talk to Noctum to ensure it is acceptable within the limits of OpenHornet.
+Issue type describes the purpose of the work. Repository category describes where the work occurs.
 
-### Where can I find issues to work?
-[The OpenHornet Hardware Project Board is located here.](https://github.com/users/jrsteensen/projects/10) The first 10 or so issues in each domain's TODO column are prioritized, but new contributors should be able to grab a issue labelled `good first issue` as a good starting place. The labels tell you what they mean if you hover your mouse over them. Prioritize `bug/obsolescence` labeled issues over `enhancement` issues.
+OpenHornet uses four primary issue types:
 
-You can alternatively [look at the Issues page](https://github.com/jrsteensen/OpenHornet/issues) for the raw, unprioritized list of OpenHornet Hardware Issues.
+#### Bug
 
-### What is the commitment level required?
-While a disciplined approach to contributions is required for OpenHornet to maintain our high quality of this project, we recognize that individuals are contributing on their own time and of their own free will. Spend as much time or as little time as you want. Every contribution is appreciated. We have had contributions from students and individuals with little to no experience, to design professionals from almost every industry in the world. 
+Use a Bug report when something in the current OpenHornet design, documentation, manufacturing package, or baseline build is incorrect or broken.
 
-## Flow Charts & Processes
+Examples include:
+
+- Incorrect dimensions or mounting geometry
+- A PCB connection or footprint error
+- A drawing that disagrees with the model
+- A manufacturing package that cannot be produced as intended
+- A baseline component that does not fit or operate as specified
+
+#### Enhancement
+
+Use an Enhancement request to propose a new capability or an intentional change to the current design.
+
+Examples include:
+
+- Adding a new feature
+- Improving fidelity
+- Making an assembly easier or less expensive to build
+- Proposing a new design approach
+- Adding an optional supported configuration
+
+#### Obsolescence
+
+Use an Obsolescence report when a purchased component is unavailable, discontinued, end-of-life, or requires a supply-driven replacement.
+
+Examples include:
+
+- A specified switch is no longer manufactured
+- An IC is end-of-life
+- A supplier permanently discontinued a specified part
+- The original component has been replaced by a newer revision
+- No legitimate distributor has stock of the specified component
+
+An Obsolescence report should identify the exact manufacturer and part number, provide availability or lifecycle evidence, and list candidate replacements when known.
+
+#### Maintenance
+
+Use a Maintenance issue when the desired design already exists, but repository artifacts must be synchronized, migrated, cleaned up, consolidated, regenerated, replaced, or standardized.
+
+Examples include:
+
+- Updating MCAD assemblies to use a newly approved PCB revision
+- Updating interconnect symbols after a PCB interface changes
+- Regenerating tracked manufacturing files
+- Standardizing KiCad libraries
+- Replacing obsolete references after the replacement design has already been approved
+- Synchronizing drawings, BOMs, models, and release files
+
+Maintenance differs from Enhancement because Maintenance does not define a new capability or design direction. It brings dependent repository artifacts into alignment with an already established design.
+
+### Repository Categories
+
+Select the category based on the affected repository area:
+
+- **MCAD / Mechanical** — Mechanical models, assemblies, structure, panels, mechanisms, mounting, fit, and physical integration
+- **ECAD / Electrical** — PCBs, schematics, KiCad libraries, interconnects, wiring, connectors, and electrical integration
+- **Artwork** — Placards, decals, labels, data plates, and vector artwork
+- **Drawings / Documentation** — Engineering drawings, instructions, specifications, and other documentation
+- **Repository / Tooling / CI** — Repository organization, automation, validation tooling, and continuous integration
+- **Other** — Work that genuinely does not fit another category
+
+Issue type and category are independent. For example:
+
+- Updating an old PCB model in Fusion is **Type: Maintenance** and **Category: MCAD**.
+- Updating an `OH_Interconnect` block symbol is **Type: Maintenance** and **Category: ECAD**.
+- Correcting an incorrect PCB connector pinout is **Type: Bug** and **Category: ECAD**.
+- Proposing a new mechanism is **Type: Enhancement** and **Category: MCAD**.
+
+Interconnect and wiring work falls under ECAD. Interconnect is not a separate category.
+
+### Baseline Builds and Modifications
+
+OpenHornet maintains the official baseline design. A reported problem should therefore apply to a part built to the applicable OpenHornet specifications or be demonstrably relevant to the baseline.
+
+If your build deviates from the baseline, disclose every relevant deviation in the issue. A modification does not automatically make a report invalid, but the report must demonstrate that the same problem exists in, or directly affects, the OpenHornet baseline.
+
+Community modifications are generally maintained by their respective authors rather than the OpenHornet contributor team. Report problems that only affect a modification to the modification’s author or repository.
+
+Do not conceal a deviation because it appears trivial. The OpenHornet maintainers must determine whether it affects the validity, safety, fit, function, manufacturing, or qualification of the report.
+
+### How to Report an Issue
+
+1. Create a GitHub account if you do not already have one.
+2. Visit the [OpenHornet issue-form selection page](https://github.com/jrsteensen/OpenHornet/issues/new/choose).
+3. Select Bug, Enhancement, Obsolescence, or Maintenance.
+4. Complete the form with as much relevant information as possible.
+5. Clearly identify anything that is unknown or has not been tested.
+6. Submit the issue and respond to any follow-up questions.
+
+A blank issue remains available for subjects that genuinely do not fit one of the four forms. When using it, provide enough context, scope, and acceptance information for another contributor to understand and act on the issue.
+
+### What a Good Issue Looks Like
+
+A good issue includes:
+
+- A clear and specific summary
+- The affected OpenHornet or COTS part numbers
+- The affected files, assemblies, PCBs, drawings, or repository paths
+- The applicable release or development branch
+- The current behavior or repository state
+- The expected or desired state
+- Steps to reproduce or locate the problem, when applicable
+- Relevant screenshots, photographs, diagrams, or annotated images
+- Any build deviations
+- Candidate solutions or replacements, when known
+- Objective completion or acceptance criteria
+- Links to related issues, pull requests, requirements, or discussions
+- Confirmation that you searched for an existing issue on the same subject
+
+Do not assume that maintainers already know which part, assembly, sheet, or file you mean. Be specific enough that someone unfamiliar with your build can locate and understand the issue.
+
+Files may be attached directly to the issue. Fusion, KiCad, STEP, log, or other files may need to be placed in a ZIP archive before GitHub will accept them.
+
+### What to Avoid
+
+Avoid:
+
+- Reporting a modification-specific problem as a baseline defect
+- Failing to disclose changes from the OpenHornet baseline
+- Reporting an ECAD problem without identifying relevant electrical modifications
+- Creating a duplicate without checking existing issues
+- Reporting only that something “does not work”
+- Omitting the affected part, file, assembly, or PCB when it can reasonably be identified
+- Treating a Discord discussion as a permanent substitute for a GitHub issue
+- Presenting an untested assumption as confirmed behavior
+- Presenting a proposed replacement as qualified before it has been reviewed and tested
+
+It is acceptable not to know everything. Clearly separate confirmed facts, observations, assumptions, proposed solutions, and test results.
+
+### Examples of Good Issues
+
+- [Issue #1204](https://github.com/jrsteensen/OpenHornet/issues/1204) — Identifies an unavailable component, documents the exact part, and proposes a possible replacement.
+- [Issue #1191](https://github.com/jrsteensen/OpenHornet/issues/1191) — Clearly identifies and illustrates an affected area of the 3D model.
+
+## Contributing to the OpenHornet Baseline
+
+### What Is an OpenHornet Contribution?
+
+A contribution generally follows this process:
+
+1. A contributor or small team selects an existing GitHub issue.
+2. The requirements and intended outcome are confirmed with Noctum or the applicable domain lead.
+3. The contributor creates a focused branch from the current `master`.
+4. The contributor completes the applicable MCAD, ECAD, documentation, artwork, or repository process.
+5. The contributor verifies the change and updates all affected artifacts.
+6. The contributor opens a pull request targeting `master`.
+7. Review comments and required changes are addressed on the same branch and pull request.
+8. The pull request is approved and merged by an authorized repository maintainer.
+
+If a contributor wants to deviate from agreed requirements, discuss the proposed deviation with Noctum or the applicable domain lead before proceeding.
+
+A pull request should normally reference the issue it addresses. Use a closing keyword such as `Closes #123` when merging the pull request should close the issue automatically.
+
+### Where Can I Find Work?
+
+The [OpenHornet Hardware Project Board](https://github.com/users/jrsteensen/projects/10) contains organized and prioritized work.
+
+The first issues in each domain’s TODO column generally represent the current priorities. New contributors should consider issues labeled `good first issue`.
+
+You can also browse the [OpenHornet Issues page](https://github.com/jrsteensen/OpenHornet/issues) for the complete, unprioritized issue list.
+
+Unless directed otherwise by a project maintainer:
+
+1. Prioritize critical and high-priority issues.
+2. Prioritize Bugs and Obsolescence that affect baseline buildability or safety.
+3. Complete blocking Maintenance work needed to propagate approved designs.
+4. Work on Enhancements after higher-priority corrective work is addressed.
+
+Check whether an issue is already assigned or has active work before starting. Comment on the issue or ask in Discord if ownership is unclear.
+
+### What Commitment Is Required?
+
+OpenHornet requires a disciplined approach so the project can maintain consistent quality, but contributors volunteer their own time and may contribute as much or as little as they can.
+
+Every useful contribution is appreciated. OpenHornet contributors have ranged from students and individuals with little prior experience to experienced design professionals from many industries.
+
+Communication is more important than speed. If you begin work and later cannot continue, update the issue so another contributor can take over without duplicating effort.
+
+## Processes
+
 ### MCAD Revision Process
-#### MCAD Revision Prerequisites 
-* Completed OH Contributor Application on file: https://openhornet.com/contributor-application/
-* Granted write access to OH F360 Repo by project maintainers. (Request from Noctum on Discord)
+
+#### MCAD Revision Prerequisites
+
+- Complete the [OpenHornet Contributor Application](https://openhornet.com/contributor-application/).
+- Obtain access to the OpenHornet Fusion 360 repository from the project maintainers. Contact Noctum on Discord.
+- Confirm the issue requirements and affected assemblies before beginning work.
+
 <details>
- <summary> Click me to view MCAD process flow chart </summary>
+<summary>Click to view the MCAD process flow chart</summary>
 
 ![MCAD Process Flow Chart](https://github.com/user-attachments/assets/3f3fed19-271c-4a21-b75d-e4c80e2093f4)
 
 </details>
 
 ### ECAD Revision Process
-#### ECAD Revision Prerequisites 
-* Completed OH Contributor Application on file: https://openhornet.com/contributor-application/
-* Use and update existing KiCAD libraries as required.
+
+#### ECAD Revision Prerequisites
+
+- Complete the [OpenHornet Contributor Application](https://openhornet.com/contributor-application/).
+- Read the applicable requirements under [`ECAD/docs/requirements`](https://github.com/jrsteensen/OpenHornet/tree/master/ECAD/docs/requirements).
+- Use the project-supported KiCad version identified by the repository.
+- Configure and use the OpenHornet KiCad libraries.
+- Update shared libraries only when required and include all affected references in the same contribution.
+- Confirm the issue requirements and affected PCBs, libraries, interconnect sheets, and outputs before beginning work.
+
+Interconnects, wiring diagrams, and `OH_Interconnect` block symbols are part of the ECAD workflow.
+
 <details>
- <summary> Click me to view ECAD process flow chart </summary>
+<summary>Click to view the ECAD process flow chart</summary>
 
 ![ECAD Revision Workflow](https://github.com/user-attachments/assets/d74f63d8-6eee-4328-be7b-78db1f2bfeac)
 
 </details>
 
 ## Required Software
+
 ### General
-* [GitHub Desktop](https://desktop.github.com/download/)
+
+- [GitHub Desktop](https://desktop.github.com/download/), or a Git command-line workflow if you are already comfortable using it
 
 ### MCAD
-* [Fusion 360 (F360)](https://www.autodesk.com/products/fusion-360/personal)
-* [Shaper Utilities](https://apps.autodesk.com/FUSION/en/Detail/Index?id=3662665235866169729&appLang=en&os=Win64)
+
+- [Fusion 360](https://www.autodesk.com/products/fusion-360/personal)
+- [Shaper Utilities](https://apps.autodesk.com/FUSION/en/Detail/Index?id=3662665235866169729&appLang=en&os=Win64)
 
 ### ECAD
-* [KiCAD v9.0.3](https://www.kicad.org/download/)
-  * [Configure KiCAD with the OH Libraries and install the KiCAD JLCPCB tools plugin.](https://github.com/jrsteensen/OpenHornet/tree/master/ECAD#installation-of-kicad-and-openhornet-libraries-optional)
+
+- [KiCad](https://www.kicad.org/download/) using the project-supported version identified in the repository
+- [OpenHornet KiCad configuration and library instructions](https://github.com/jrsteensen/OpenHornet/tree/master/ECAD#installation-of-kicad-and-openhornet-libraries-optional)
+
+Before changing a PCB or schematic, review the applicable OpenHornet ECAD requirements and confirm that the local KiCad libraries resolve to the same repository checkout and revision being edited.
 
 ## GitHub Operations and Standards
-### How to create a Pull Request
-1. **Fork the OH repo**
-    1. Click on the `Fork` button in the top right corner of the project's GitHub page.
-        - This creates a fork of the repository under your github account you can modify at will.
-2. **Clone the OH repo**
-    - The first time, you will need to install the github desktop app, open it and login with your GitHub account info. (If you know how to use CLI GIT, this guide is probably too basic for you.) 
-    1. Open the GitHub Desktop App. Click `File` > `Clone Repository`.
-    1. Click on the OpenHornet fork under your account, and pick an empty folder for it to clone into. (Caution: its a several gigs of data.)
-    1. Click `Clone`. 
-        - Now you have a copy of the OpenHornet Project Dev Files on your PC.
-3. **Select the base branch**
-    1. Click on `Current branch` at the top, select the `master` branch.
-4. **Create a branch**
-    1. Click on `Current branch` at the top, click `New Branch`, and create a branch. 
-        - Make sure it's descriptive and follows the guidelines below.
-5. **Make the change**
-    - Navigate to the folder you cloned OH to, then make the change(s) you want to contribute back to OpenHornet.
-6. **Commit the change**
-    1. After completing your desired change, go back to GitHub desktop app and complete the commit title and descriptions fields. 
-        - Title should be brief, description should be verbose. Commit frequently, so you have lots of points to roll back to if something doesn't work out.
-7. **Push the change**
-    1. Click the button that displays ```Publish branch``` to sync changes to GitHub. 
-        - Now you have the same copy of this branch on your computer as well as on GitHub.
-8. **Submit a Pull Request**
-    - This is where you really document the nitty gritty of what you did and why you did it. A Pull Request notifies the project maintainers that you have some work that they should review and eventually add to the project.
-    1. Go to the main page of your fork on GitHub and click on the highlighted PR message with a green button displaying ```Compare & pull request```.
-    2. Write a title and in the comments section summarize the work you did. 
-        - Use our template that shows when you create a PR. 
-        - Be verbose. 
-        - Be detailed. 
-        - Add pictures describing your change. 
-        - Tell us why it changed. 
-        - Reference an issue. 
-        - Use the checklist in the PR.
-    3. Click ```Create pull request``` and leave the box checked that says ```Allow edits from maintainers```.
 
-### Aw crap, I need to fix my PR (Or a reviewer requested changes.)
-* That's easy! Just make another commit against the same branch the PR is against and it will apply it to the PR. (Try not to open a new PR unless explicitly instructed to by repository maintainers.)
+### How to Create a Pull Request
+
+#### 1. Fork the OpenHornet repository
+
+Click **Fork** in the upper-right corner of the [OpenHornet repository](https://github.com/jrsteensen/OpenHornet).
+
+This creates a copy of the repository under your GitHub account.
+
+#### 2. Clone your fork
+
+1. Install and sign in to GitHub Desktop.
+2. Select **File → Clone Repository**.
+3. Select your OpenHornet fork.
+4. Choose an empty local folder.
+5. Click **Clone**.
+
+The repository is several gigabytes, so the initial clone may take some time.
+
+#### 3. Select `master`
+
+In GitHub Desktop, select **Current branch**, then select `master`.
+
+Pull the latest changes before creating your contribution branch.
+
+#### 4. Create a contribution branch
+
+Select **Current branch → New Branch** and create a descriptive branch following the naming guidance below.
+
+Create the branch from the current tip of `master`.
+
+#### 5. Make the change
+
+Make the required changes in the appropriate application.
+
+Keep the contribution focused on the issue being addressed. Update every affected caller, model, assembly, drawing, PCB, library, BOM, interconnect, manufacturing output, test, and document required by the change.
+
+#### 6. Verify the change
+
+Complete the applicable design, fit, electrical, manufacturing, documentation, and repository checks.
+
+Document what was tested, what was not tested, and any remaining limitations. Do not treat a clean automated check as proof of physical qualification.
+
+#### 7. Commit the change
+
+Return to GitHub Desktop and enter a clear commit subject and detailed description.
+
+Commit in focused increments so the history provides useful review and rollback points.
+
+#### 8. Push the branch
+
+Click **Publish branch** or **Push origin** to upload the branch to your GitHub fork.
+
+#### 9. Open the pull request
+
+1. Open your fork on GitHub.
+2. Select **Compare & pull request**.
+3. Confirm that the base repository is `jrsteensen/OpenHornet`.
+4. Confirm that the base branch is `master`.
+5. Enter a clear title and complete the pull-request template.
+6. Explain what changed and why.
+7. Link the applicable issue.
+8. Include before-and-after screenshots where appropriate.
+9. Describe validation and test results.
+10. Complete the applicable checklist.
+11. Leave **Allow edits from maintainers** enabled.
+12. Select **Create pull request**.
+
+### Updating an Existing Pull Request
+
+If a reviewer requests changes, make the changes on the same local branch, commit them, and push the branch again.
+
+The existing pull request updates automatically. Do not open another pull request unless a repository maintainer specifically requests one.
 
 ## Repository Structure
 
-In a trunk-based workflow, the repository has **one primary long-lived branch** that represents the current integration point for the project. All contributors branch from it, keep their work small and focused, and merge back into it through pull requests as quickly as practical.
+OpenHornet uses a trunk-based workflow with one primary long-lived branch representing the current project integration point.
 
-For OpenHornet, the trunk should be the `master` branch unless the project administrators later choose to rename it to `main`.
+The trunk is `master`.
 
 ```text
 master
@@ -135,128 +380,186 @@ master
 
 ### Branches
 
-#### Trunk branch (`master`)
+#### Trunk Branch (`master`)
 
-The `master` branch is the **single long-lived branch** for the repository.
+The `master` branch is the single long-lived integration branch.
 
-It serves as the shared integration branch for all ongoing work and should always remain in a healthy, reviewable state. All contribution branches are created from `master` and shall open pull requests back into `master`.
+All contribution branches are created from `master` and open pull requests back into `master`. The branch should remain healthy and reviewable.
 
-Contributors shall **not commit directly to `master`** unless they are explicitly authorized project maintainers performing approved administrative work.
+Contributors must not commit directly to `master` unless they are authorized project maintainers performing approved administrative work.
 
-#### Short-lived contribution branches
+There is no permanent `develop` branch.
 
-All non-administrative work should be done on a **short-lived branch** created from the current tip of `master`.
+#### Short-Lived Contribution Branches
+
+All non-administrative work should occur on a short-lived branch created from the current tip of `master`.
 
 Branches should be:
-- focused on a single change or tightly related set of changes
-- kept as small as practical
-- merged back promptly once reviewed
-- deleted after merge
 
-Unlike the previous model, there is **no permanent `develop` branch**.
+- Focused on a single change or tightly related group of changes
+- Kept as small as practical
+- Pushed regularly
+- Updated when `master` changes materially
+- Merged promptly after review
+- Deleted after merge
 
-##### Branch Types
+### Branch Types
 
-- **Feature** branches are used for new capabilities, new parts, new assemblies, new documentation sections tied to new work, or other additive changes. Example names include: `feat/ejection-seat-9-0` or `feat/ufcd-backlight-rework`.
-- **Fix** branches are used to correct identified problems in hardware, documentation, software, manufacturing files, or supporting materials. Example names include: `fix/obsolete-potentiometer` or `fix/mip-panel-hole-alignment`
-- **Documentation** branches are used when the work is documentation-only and is not naturally bundled with another change. Example names include: `docs/system-interconnect` or `docs/contributing-guide-update`.
-- **Chore** branches are used for cleanup, refactoring, file organization, naming consistency, standards alignment, or maintenance work that is not a feature and not a bugfix. Example names include: `chore/hardware-optimization` or `chore/normalize-file-names`.
+Branch type describes the implementation work and does not have to match the issue type exactly.
+
+- **Feature (`feat/`)** — New capabilities, new parts, new assemblies, or other additive changes
+- **Fix (`fix/`)** — Corrections to hardware, documentation, manufacturing files, or other baseline artifacts
+- **Documentation (`docs/`)** — Documentation-only changes that are not naturally bundled with other work
+- **Chore (`chore/`)** — Cleanup, synchronization, migration, refactoring, file organization, naming consistency, regeneration, or other maintenance work
+
+An Obsolescence issue may result in a `fix/` branch when a component replacement changes the baseline. A Maintenance issue will often use a `chore/` branch, but may use another prefix when that better describes the implementation.
 
 ### Branch Naming
 
-Branch names should be descriptive and concise. Use lowercase letters, numbers, and hyphens. The preferred format is: `type/short-description`. Some examples are: `feat/right-console-panel-update`, `fix/standby-altimeter-clearance`, `docs/jlcpcb-package-guide`, or `chore/f360-file-cleanup`.
+Use lowercase letters, numbers, and hyphens. The preferred format is:
 
-Avoid vague names such as `johns-branch`, `stuff`, `new-update`, or `test`.
+```text
+type/short-description
+```
 
-### Pull Request Target
+Examples:
 
-All pull requests shall target `master`.
+- `feat/right-console-panel-update`
+- `fix/obsolete-potentiometer`
+- `fix/standby-altimeter-clearance`
+- `docs/jlcpcb-package-guide`
+- `chore/update-absis-models`
+- `chore/normalize-file-names`
 
-A pull request should represent a change that is small enough to review effectively and complete enough to merge safely. If a change grows too large, split it into multiple pull requests whenever practical.
+Avoid vague names such as:
+
+- `johns-branch`
+- `stuff`
+- `new-update`
+- `test`
+
+### Pull Request Targets
+
+All normal pull requests must target `master`.
+
+A pull request should be small enough to review effectively and complete enough to merge safely. Split unrelated or independently reviewable work into separate pull requests whenever practical.
 
 ### Keeping Branches Current
 
-Because trunk-based development relies on frequent integration, contributors should keep their branch current with `master` throughout development.
+Keep contribution branches current with `master` during development by either:
 
-This can be done by regularly:
-- rebasing onto `master`, or
-- merging `master` into the branch
+- Rebasing onto `master`, or
+- Merging `master` into the contribution branch
 
-If you are not comfortable with rebasing, use a normal merge from `master` into your branch.
+If you are not comfortable rebasing, merge `master` into your branch.
 
-The goal is to reduce merge conflicts, surface dependency issues early, and avoid long-lived branch drift.
+The goal is to reduce merge conflicts, expose dependency problems early, and avoid long-lived branch drift.
 
 ## Merge Expectations
 
 Before a branch is merged:
-- the work should be reviewed
-- related discussion should be resolved
-- required checks should pass, if checks are configured
-- the contributor should ensure the branch is up to date with `master`
-- the PR description should clearly explain what changed and why
 
-Once merged, the source branch should be deleted.
+- The work has been reviewed.
+- Related discussion has been resolved.
+- Required checks pass, if checks are configured.
+- The branch is sufficiently current with `master`.
+- The pull-request description clearly explains what changed and why.
+- Applicable requirements and acceptance criteria are satisfied.
+- Affected dependent artifacts are updated or separately tracked.
+- Validation and qualification status are stated accurately.
+- Unresolved risks and limitations are documented.
+
+Repository maintainers may merge development hardware before physical qualification when its status and limitations are clearly disclosed. Merging establishes the development baseline; it does not by itself qualify hardware for release.
+
+After a pull request is merged, delete the source branch unless it is intentionally retained for continuing coordinated work.
 
 ### Releases
 
-In this model, releases are cut **from `master`**, because `master` is the trunk and the authoritative integration branch.
+Releases are cut from `master` because it is the authoritative integration branch.
 
-Project administrators may create temporary release tags or release branches if needed for packaging, validation, or rollback purposes, but those are administrative release tools - not normal contributor workflow branches.
+Project administrators may create temporary release branches or tags for packaging, validation, or rollback. These are administrative release tools rather than normal contributor workflow branches.
+
+Milestones identify the most appropriate target release but are intentionally flexible. Work may move between milestones as priorities, dependencies, qualification, and release scope change.
 
 ### Why OpenHornet Uses This Strategy
 
 A trunk-based workflow helps OpenHornet:
 
-- integrate work more often
-- reduce divergence between contributors
-- catch dependency and fitment conflicts earlier
-- simplify the contribution model for new contributors
-- avoid large, stale, hard-to-review branches
+- Integrate work more frequently
+- Reduce divergence between contributors
+- Catch dependency and fitment conflicts earlier
+- Simplify the contribution model
+- Avoid large, stale, difficult-to-review branches
 
-The expectation is simple:
+The normal workflow is:
 
-1. Branch from `master`
-2. Make a focused change
-3. Commit and push frequently
-4. Open a pull request into `master`
-5. Address review feedback on the same branch
-6. Merge and delete the branch
+1. Branch from `master`.
+2. Make a focused change.
+3. Commit and push regularly.
+4. Open a pull request targeting `master`.
+5. Address review feedback on the same branch.
+6. Merge and delete the branch.
 
-### Commits
+## Commit Standards
 
-#### Commit Frequency
-Commits should be made in **small, focused increments** and pushed to the remote repository regularly while work is in progress.
+### Commit Frequency
 
-Contributors should push commits on any day work has taken place, and preferably push as work progresses rather than waiting until the end of the day.
+Make commits in small, focused increments and push them regularly while work is in progress.
 
-Frequent pushes help:
-- reduce duplicated effort
-- surface conflicts earlier
-- make review easier
-- reduce the risk of lost work
+Contributors should push commits on any day when work occurs and preferably as work progresses rather than waiting until the end of the day.
 
-Large, long-running sets of unpushed local commits should be avoided whenever practical.
+Frequent pushes:
 
-#### Commit Messages
-* The commit subject should be capitalized.
-* The commit subject should be no more than 50 characters in length, with limited flexibility up to 72 characters as a hard maximum.
-* The commit subject should not contain punctuation at the end.
-* The commit subject should use the imperative mood (for example, "Refactor subsystem X" or "Update getting started documentation").
-* A properly formed Git commit subject line should always be able to complete the following sentence:
-  * If applied, this commit will **your subject line here**
-  * For example:
-    * If applied, this commit will *Refactor subsystem X for readability*
-    * If applied, this commit will *Update getting started documentation*
-    * If applied, this commit will *Remove deprecated methods*
-    * If applied, this commit will *Release version 1.0.0*
-    * If applied, this commit will *Merge pull request #123 from user/branch*
-* The commit message body should use proper capitalization and punctuation.
-* The commit message body should be detailed enough that the reader can understand the changes made and why they were made.
-* The commit message body should reference related issues and pull requests at the end when applicable. Example:
-  > Closes: #123  
-  > See also: #456, #789
+- Reduce duplicated work
+- Surface conflicts earlier
+- Make review easier
+- Provide useful rollback points
+- Reduce the risk of lost work
+
+Avoid large, long-running collections of unpushed local commits whenever practical.
+
+### Commit Messages
+
+Commit subjects should:
+
+- Begin with a capital letter
+- Use the imperative mood
+- Normally be no more than 50 characters
+- Never exceed 72 characters without a specific reason
+- Not end with punctuation
+
+A properly formed subject should complete this sentence:
+
+> If applied, this commit will **[commit subject]**.
+
+Examples:
+
+- `Refactor subsystem X for readability`
+- `Update contributing documentation`
+- `Remove deprecated hardware references`
+- `Release version 1.0.0`
+
+The commit body should:
+
+- Use normal capitalization and punctuation
+- Explain what changed
+- Explain why it changed
+- Describe important limitations or consequences
+- Reference related issues and pull requests
+
+Example:
+
+```text
+Closes: #123
+See also: #456, #789
+```
 
 ## Important Links
-* [Build Package Requirements](https://github.com/jrsteensen/OpenHornet/wiki/Build-Package-Requirements)
-* [Generating F360 Manufacturing Files](https://github.com/jrsteensen/OpenHornet/wiki/HOWTO:-Generating-Fusion360-Manufacturing-Files)
-* [Generating JLCPCB Release Package](https://github.com/jrsteensen/OpenHornet/tree/master/ECAD#step-three--add-kicad-jlcpcb-tools-plugin-optional)
+
+- [OpenHornet Contributor Application](https://openhornet.com/contributor-application/)
+- [OpenHornet Issue Forms](https://github.com/jrsteensen/OpenHornet/issues/new/choose)
+- [OpenHornet Hardware Project Board](https://github.com/users/jrsteensen/projects/10)
+- [Build Package Requirements](https://github.com/jrsteensen/OpenHornet/wiki/Build-Package-Requirements)
+- [Generating Fusion 360 Manufacturing Files](https://github.com/jrsteensen/OpenHornet/wiki/HOWTO:-Generating-Fusion360-Manufacturing-Files)
+- [OpenHornet ECAD Requirements](https://github.com/jrsteensen/OpenHornet/tree/master/ECAD/docs/requirements)
+- [Generating the JLCPCB Release Package](https://github.com/jrsteensen/OpenHornet/tree/master/ECAD#step-three--add-kicad-jlcpcb-tools-plugin-optional)
