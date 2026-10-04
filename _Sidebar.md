@@ -11,6 +11,7 @@
 - [Release Lifecycle & Preparation](https://github.com/jrsteensen/OpenHornet/wiki/OpenHornet-Releases)
 
 ### Electronics
+- [KiCad 10 Library Setup](https://github.com/jrsteensen/OpenHornet/blob/master/ECAD/docs/SYMBOL_LIBRARIES.md)
 - Design Reference
     - [3D Component Library](ECAD-3D-Components-Library)
     - [Wiring/Interconnect Spec/Practices](Wiring-Interconnect-Specification-and-Practices)
