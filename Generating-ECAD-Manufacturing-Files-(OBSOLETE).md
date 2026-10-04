@@ -1,7 +1,9 @@
 # THIS PAGE IS OBSOLETE.
 
+Use **KiCad 10** and the current [ECAD setup](https://github.com/jrsteensen/OpenHornet/blob/master/ECAD/README.md), [manufacturing requirements](https://github.com/jrsteensen/OpenHornet/blob/master/ECAD/docs/requirements/MANUFACTURING.md) and [validation guide](https://github.com/jrsteensen/OpenHornet/blob/master/ECAD/docs/requirements/VALIDATION.md). The historical procedure and screenshots below are retained for reference.
+
 ## Requirements:
-KiCAD 5.1.0 or above
+KiCad 10
 
 ## Prerequisite:
 Make sure that the PCB you intend to create manufacturing files for is finished and reviewed. Every time there are changes on the PCB, the manufacturing files have to be re-generated.
