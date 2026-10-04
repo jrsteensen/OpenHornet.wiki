@@ -292,6 +292,8 @@ Before changing a PCB or schematic, review the applicable OpenHornet ECAD requir
 
 #### KiCad 10 symbol library setup
 
+**Windows shortcut:** use the [PowerShell path setup script](https://github.com/jrsteensen/OpenHornet/blob/master/utils/tools/ecad/Set-OpenHornetKiCadPaths.ps1) to install or update all four paths: symbols, footprints, 3D models and drawing templates. Start KiCad 10 once to initialize preferences, then close all KiCad applications. See the [commands, preview mode and backup/restore instructions](https://github.com/jrsteensen/OpenHornet/blob/master/ECAD/docs/SYMBOL_LIBRARIES.md#windows-path-setup-script). After running the script, register or update the symbol and footprint libraries through KiCad as described below.
+
 After pulling the library migration, set `KICAD_USER_OH_SYMBOLS` in **Preferences → Configure Paths** to the absolute path of `ECAD/lib/OH_Symbols` in your checkout, for example `C:\GitHub\OpenHornet\ECAD\lib\OH_Symbols` on Windows. Keep all OpenHornet path variables pointed at the same checkout and revision.
 
 In **Preferences → Manage Symbol Libraries**, add or edit these rows using library format **KiCad**:
